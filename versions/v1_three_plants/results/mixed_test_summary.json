@@ -1,0 +1,28 @@
+{
+  "checkpoint": "last",
+  "checkpoint_epoch": 12,
+  "split": "test",
+  "plantvillage": {
+    "images": 1979,
+    "macro_f1": 0.9490373683626584,
+    "macro_f1_95": [
+      0.9363473929470438,
+      0.9603895005015829
+    ],
+    "accuracy": 0.9621020717534108,
+    "right_crop": 0.9969681657402729,
+    "mean_confidence_when_wrong": 0.7476902008056641
+  },
+  "plantdoc": {
+    "images": 111,
+    "macro_f1": 0.5062863401536171,
+    "macro_f1_95": [
+      0.4202745653967866,
+      0.5858308463221835
+    ],
+    "accuracy": 0.5135135135135135,
+    "right_crop": 0.9099099099099099,
+    "mean_confidence_when_wrong": 0.7746956944465637
+  },
+  "gap": 0.44275102820904133
+}

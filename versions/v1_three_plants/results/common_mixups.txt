@@ -1,0 +1,13 @@
+count  true -> predicted
+  7  tomato_late_blight -> potato_late_blight
+  6  tomato_bacterial_spot -> tomato_septoria
+  6  maize_grey_leaf_spot -> maize_leaf_blight
+  5  potato_early_blight -> potato_late_blight
+  5  tomato_leaf_mold -> tomato_bacterial_spot
+  4  maize_rust -> maize_leaf_blight
+  3  tomato_bacterial_spot -> tomato_leaf_mold
+  3  tomato_mosaic_virus -> tomato_yellow_curl
+  3  maize_leaf_blight -> maize_grey_leaf_spot
+  3  tomato_septoria -> tomato_bacterial_spot
+  3  tomato_bacterial_spot -> tomato_early_blight
+  3  potato_late_blight -> potato_early_blight

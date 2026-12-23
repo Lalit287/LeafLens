@@ -1,0 +1,44 @@
+{
+  "non_leaf": {
+    "photos": 100,
+    "rejected": 93,
+    "share_rejected": 0.9299999999999999,
+    "wrongly_answered": [
+      [
+        "squash_powdery_mildew",
+        0.82,
+        "data/nonleaf_raw/imagenette2-160/val/n03000684/n03000684_17200.JPEG"
+      ],
+      [
+        "mango_anthracnose",
+        0.79,
+        "data/nonleaf_raw/imagenette2-160/val/n03394916/n03394916_40411.JPEG"
+      ],
+      [
+        "blueberry_healthy",
+        0.75,
+        "data/nonleaf_raw/imagenette2-160/val/n03394916/n03394916_37960.JPEG"
+      ],
+      [
+        "pepper_bacterial_spot",
+        0.66,
+        "data/nonleaf_raw/imagenette2-160/val/n03425413/n03425413_18562.JPEG"
+      ],
+      [
+        "sugarcane_red_rot",
+        0.69,
+        "data/nonleaf_raw/imagenette2-160/val/n03425413/n03425413_20892.JPEG"
+      ],
+      [
+        "apple_healthy",
+        0.85,
+        "data/nonleaf_raw/imagenette2-160/val/n03445777/n03445777_9270.JPEG"
+      ],
+      [
+        "apple_healthy",
+        0.69,
+        "data/nonleaf_raw/imagenette2-160/val/n03445777/n03445777_5590.JPEG"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+                       precision    recall  f1-score   support
+
+       tomato_healthy       0.98      1.00      0.99       159
+  tomato_early_blight       0.94      0.93      0.93       100
+   tomato_late_blight       0.98      0.98      0.98       191
+tomato_bacterial_spot       0.83      0.99      0.90       215
+      tomato_septoria       0.98      0.95      0.97       176
+     tomato_leaf_mold       0.99      1.00      0.99        96
+  tomato_mosaic_virus       1.00      1.00      1.00        21
+   tomato_yellow_curl       1.00      0.92      0.96       536
+  potato_early_blight       0.97      0.99      0.98       100
+   potato_late_blight       0.98      0.96      0.97       100
+ maize_grey_leaf_spot       0.88      0.96      0.92        53
+    maize_leaf_blight       0.96      0.96      0.96        96
+           maize_rust       1.00      0.96      0.98       127
+
+             accuracy                           0.96      1970
+            macro avg       0.96      0.97      0.96      1970
+         weighted avg       0.96      0.96      0.96      1970

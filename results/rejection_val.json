@@ -1,0 +1,14 @@
+{
+  "non_leaf": {
+    "photos": 100,
+    "rejected": 99,
+    "share_rejected": 0.99,
+    "wrongly_answered": [
+      [
+        "apple_scab",
+        0.77,
+        "data/nonleaf_raw/imagenette2-160/val/n03000684/n03000684_16431.JPEG"
+      ]
+    ]
+  }
+}

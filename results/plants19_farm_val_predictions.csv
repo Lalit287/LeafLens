@@ -1,0 +1,1316 @@
+path,label,predicted,confidence
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/140.jpeg,banana_cordana,banana_sigatoka,0.7929
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/141.jpeg,banana_cordana,banana_cordana,0.9997
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/142.jpeg,banana_cordana,banana_cordana,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/143.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/144.jpeg,banana_cordana,banana_cordana,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/145.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/146.jpeg,banana_cordana,banana_cordana,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/147.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/148.jpeg,banana_cordana,banana_cordana,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/149.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/80.jpeg,banana_cordana,banana_cordana,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/81.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/82.jpeg,banana_cordana,banana_cordana,0.9995
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/83.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/84.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/85.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/86.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/87.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/88.jpeg,banana_cordana,banana_cordana,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/cordana/89.jpeg,banana_cordana,banana_cordana,0.9975
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/20.jpeg,banana_healthy,banana_healthy,0.9998
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/23.jpeg,banana_healthy,banana_healthy,0.9987
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/25.jpeg,banana_healthy,banana_healthy,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/26.jpeg,banana_healthy,banana_healthy,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/27.jpeg,banana_healthy,banana_healthy,0.8763
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/28.jpeg,banana_healthy,banana_healthy,0.9971
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/29.jpeg,banana_healthy,banana_healthy,0.8792
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/32.jpeg,banana_healthy,banana_healthy,0.9766
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/33.jpeg,banana_healthy,banana_healthy,0.9946
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/healthy/35.jpeg,banana_healthy,banana_healthy,0.9984
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/100.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/131.jpeg,banana_pestalotiopsis,banana_cordana,0.976
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/132.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/133.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9997
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/134.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/135.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.7697
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/136.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/137.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/138.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.8044
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/139.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9942
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/140.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9939
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/81.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.771
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/82.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9997
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/83.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/84.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/85.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/86.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/87.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/88.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/89.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/90.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/91.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/92.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9565
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/93.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/94.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/95.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/96.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9633
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/97.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9981
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/98.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/pestalotiopsis/99.jpeg,banana_pestalotiopsis,banana_pestalotiopsis,0.978
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/10.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/11.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/12.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/13.jpeg,banana_sigatoka,banana_sigatoka,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/14.jpeg,banana_sigatoka,banana_sigatoka,0.9991
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/15.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/16.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/17.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/18.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/19.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/260.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/261.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/262.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/263.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/264.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/265.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/266.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/267.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/268.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/269.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/300.jpeg,banana_sigatoka,banana_sigatoka,0.9997
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/301.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/302.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/303.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/304.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/305.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/306.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/307.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/308.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/309.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/440.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/441.jpeg,banana_sigatoka,banana_sigatoka,0.9993
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/442.jpeg,banana_sigatoka,banana_sigatoka,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/443.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/444.jpeg,banana_sigatoka,banana_sigatoka,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/445.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/446.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/447.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/448.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/449.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/450.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/451.jpeg,banana_sigatoka,banana_sigatoka,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/452.jpeg,banana_sigatoka,banana_sigatoka,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/453.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/454.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/455.jpeg,banana_sigatoka,banana_sigatoka,0.9974
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/456.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/457.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/458.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/459.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/80.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/81.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/82.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/83.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/84.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/85.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/86.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/87.jpeg,banana_sigatoka,banana_sigatoka,1.0
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/88.jpeg,banana_sigatoka,banana_sigatoka,0.9999
+data/extra/banana/x/Banana Leaf Spot Diseases (BananaLSD) Dataset for Classification of Banana Leaf Diseases Using Machine Learning/BananaLSD/OriginalSet/sigatoka/89.jpeg,banana_sigatoka,banana_sigatoka,0.9977
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00061.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9695
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00062.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9912
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00063.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9878
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00064.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.8386
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00065.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.8934
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00066.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9624
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00067.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9936
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00068.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.8039
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00069.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.6958
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00070.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9383
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00111.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.999
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00112.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9981
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00113.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9977
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00114.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9975
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00115.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9852
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00116.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9976
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00117.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.913
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00118.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9388
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00119.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9982
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00120.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9981
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00171.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9996
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00172.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9978
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00173.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9957
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00174.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9988
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00175.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9969
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00176.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9975
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00177.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9994
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00178.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.983
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00179.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.995
+data/extra/cotton/x/Original Dataset/Bacterial Blight/BBC00180.jpg,cotton_bacterial_blight,cotton_bacterial_blight,0.9964
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00001.jpg,cotton_curl_virus,cotton_leafhopper_damage,0.7648
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00002.jpg,cotton_curl_virus,cotton_curl_virus,0.9297
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00003.jpg,cotton_curl_virus,cotton_curl_virus,0.9514
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00004.jpg,cotton_curl_virus,cotton_leafhopper_damage,0.4959
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00005.jpg,cotton_curl_virus,cotton_curl_virus,0.7726
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00006.jpg,cotton_curl_virus,cotton_curl_virus,0.7922
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00007.jpg,cotton_curl_virus,cotton_curl_virus,0.5326
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00008.jpg,cotton_curl_virus,cotton_curl_virus,0.9999
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00009.jpg,cotton_curl_virus,cotton_curl_virus,0.9994
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00010.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00086.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00087.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00088.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00089.jpg,cotton_curl_virus,cotton_curl_virus,0.9987
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00090.jpg,cotton_curl_virus,cotton_curl_virus,0.9868
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00091.jpg,cotton_curl_virus,cotton_curl_virus,0.9991
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00092.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00093.jpg,cotton_curl_virus,cotton_curl_virus,0.9999
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00094.jpg,cotton_curl_virus,cotton_curl_virus,0.9987
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00095.jpg,cotton_curl_virus,cotton_curl_virus,0.9981
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00096.jpg,cotton_curl_virus,cotton_curl_virus,0.9621
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00097.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00098.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00099.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00100.jpg,cotton_curl_virus,cotton_curl_virus,1.0
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00101.jpg,cotton_curl_virus,cotton_curl_virus,0.9997
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00102.jpg,cotton_curl_virus,cotton_curl_virus,0.9979
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00103.jpg,cotton_curl_virus,cotton_curl_virus,0.9994
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00104.jpg,cotton_curl_virus,cotton_curl_virus,0.9999
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00105.jpg,cotton_curl_virus,cotton_curl_virus,0.9985
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00216.jpg,cotton_curl_virus,cotton_curl_virus,0.9849
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00217.jpg,cotton_curl_virus,cotton_curl_virus,0.7037
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00218.jpg,cotton_curl_virus,cotton_curl_virus,0.8693
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00219.jpg,cotton_curl_virus,cotton_curl_virus,0.99
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00220.jpg,cotton_curl_virus,cotton_curl_virus,0.942
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00221.jpg,cotton_curl_virus,cotton_curl_virus,0.9972
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00222.jpg,cotton_curl_virus,cotton_curl_virus,0.9603
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00223.jpg,cotton_curl_virus,cotton_curl_virus,0.8358
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00224.jpg,cotton_curl_virus,cotton_curl_virus,0.9921
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00225.jpg,cotton_curl_virus,cotton_curl_virus,0.981
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00416.jpg,cotton_curl_virus,cotton_curl_virus,0.9861
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00417.jpg,cotton_curl_virus,cotton_curl_virus,0.9691
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00418.jpg,cotton_curl_virus,cotton_bacterial_blight,0.5657
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00419.jpg,cotton_curl_virus,cotton_curl_virus,0.9893
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00420.jpg,cotton_curl_virus,cotton_curl_virus,0.944
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00421.jpg,cotton_curl_virus,cotton_bacterial_blight,0.5263
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00422.jpg,cotton_curl_virus,cotton_curl_virus,0.8748
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00423.jpg,cotton_curl_virus,cotton_bacterial_blight,0.9581
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00424.jpg,cotton_curl_virus,cotton_curl_virus,0.8094
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00425.jpg,cotton_curl_virus,cotton_curl_virus,0.998
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00426.jpg,cotton_curl_virus,cotton_curl_virus,0.7134
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00427.jpg,cotton_curl_virus,cotton_curl_virus,0.7439
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00428.jpg,cotton_curl_virus,cotton_curl_virus,0.9961
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00429.jpg,cotton_curl_virus,cotton_curl_virus,0.9999
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00430.jpg,cotton_curl_virus,cotton_curl_virus,0.9975
+data/extra/cotton/x/Original Dataset/Curl Virus/CV00431.jpg,cotton_curl_virus,cotton_herbicide_damage,0.6818
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00051.jpg,cotton_healthy,cotton_healthy,0.9997
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00052.jpg,cotton_healthy,cotton_healthy,0.9999
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00053.jpg,cotton_healthy,cotton_healthy,0.9999
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00054.jpg,cotton_healthy,cotton_healthy,0.995
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00055.jpg,cotton_healthy,cotton_healthy,0.9999
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00056.jpg,cotton_healthy,cotton_healthy,0.9999
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00057.jpg,cotton_healthy,cotton_healthy,0.9986
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00058.jpg,cotton_healthy,cotton_healthy,0.9939
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00059.jpg,cotton_healthy,cotton_healthy,0.9978
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00060.jpg,cotton_healthy,cotton_healthy,0.9998
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00191.jpg,cotton_healthy,cotton_healthy,0.9945
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00192.jpg,cotton_healthy,cotton_healthy,0.9958
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00193.jpg,cotton_healthy,cotton_healthy,0.9611
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00194.jpg,cotton_healthy,cotton_healthy,0.9974
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00195.jpg,cotton_healthy,cotton_healthy,0.9951
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00196.jpg,cotton_healthy,cotton_healthy,0.9951
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00197.jpg,cotton_healthy,cotton_healthy,0.9995
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00198.jpg,cotton_healthy,cotton_healthy,0.9975
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00199.jpg,cotton_healthy,cotton_healthy,0.9992
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00200.jpg,cotton_healthy,cotton_healthy,0.9954
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00211.jpg,cotton_healthy,cotton_healthy,0.994
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00212.jpg,cotton_healthy,cotton_healthy,0.9921
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00213.jpg,cotton_healthy,cotton_healthy,0.9993
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00214.jpg,cotton_healthy,cotton_healthy,0.9984
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00215.jpg,cotton_healthy,cotton_healthy,0.9993
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00216.jpg,cotton_healthy,cotton_healthy,0.999
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00217.jpg,cotton_healthy,cotton_healthy,0.9989
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00218.jpg,cotton_healthy,cotton_healthy,0.9831
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00219.jpg,cotton_healthy,cotton_healthy,0.9873
+data/extra/cotton/x/Original Dataset/Healthy Leaf/HL00220.jpg,cotton_healthy,cotton_healthy,0.9992
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00051.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9999
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00052.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9997
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00053.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9999
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00054.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.8518
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00055.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9979
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00056.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9991
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00057.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00058.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9999
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00059.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9999
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00060.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.8857
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00181.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00182.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00183.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00184.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9999
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00185.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9998
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00186.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9998
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00187.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9754
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00188.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9996
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00189.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9992
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00190.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00211.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00212.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9994
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00213.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00214.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00215.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00216.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9984
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00217.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00218.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00219.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00220.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00231.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00232.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00233.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00234.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00235.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00236.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00237.jpg,cotton_herbicide_damage,cotton_herbicide_damage,0.9998
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00238.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00239.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Herbicide Growth Damage/HGD00240.jpg,cotton_herbicide_damage,cotton_herbicide_damage,1.0
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00162.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9959
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00163.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9996
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00164.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00165.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9774
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00166.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00167.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00168.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.978
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00169.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.8269
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00170.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9982
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00171.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9994
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00182.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9987
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00183.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9973
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00184.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9992
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00185.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.7082
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00186.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9827
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00187.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9995
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00188.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9747
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00189.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9917
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00190.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9985
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00191.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9996
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00222.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9992
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00223.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9951
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00224.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00225.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9969
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00226.jpg,cotton_leaf_reddening,cotton_leaf_reddening,1.0
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00227.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00228.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00229.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9997
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00230.jpg,cotton_leaf_reddening,cotton_leaf_reddening,1.0
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00231.jpg,cotton_leaf_reddening,cotton_leaf_reddening,1.0
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00282.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9995
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00283.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9997
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00284.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9985
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00285.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9943
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00286.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9958
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00287.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9989
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00288.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.7879
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00289.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9987
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00290.jpg,cotton_leaf_reddening,cotton_leaf_reddening,1.0
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00291.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00372.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9991
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00373.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9522
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00374.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9683
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00375.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9939
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00376.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.8281
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00377.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.6796
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00378.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9837
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00379.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9936
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00380.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9815
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00381.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9973
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00382.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9671
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00383.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.6055
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00384.jpg,cotton_leaf_reddening,potato_early_blight,0.5865
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00385.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.6749
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00386.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9973
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00387.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00388.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9997
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00389.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9112
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00390.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.8861
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00391.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9748
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00392.jpg,cotton_leaf_reddening,cotton_leaf_variegation,0.9851
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00393.jpg,cotton_leaf_reddening,cotton_leaf_variegation,0.9958
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00394.jpg,cotton_leaf_reddening,cotton_leaf_variegation,0.652
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00395.jpg,cotton_leaf_reddening,cotton_leaf_variegation,0.9562
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00396.jpg,cotton_leaf_reddening,cotton_leaf_variegation,0.9793
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00397.jpg,cotton_leaf_reddening,cotton_leaf_variegation,0.5503
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00398.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.997
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00399.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9775
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00400.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9975
+data/extra/cotton/x/Original Dataset/Leaf Redding/LR00401.jpg,cotton_leaf_reddening,cotton_leaf_reddening,0.9994
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00051.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9996
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00052.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9982
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00053.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9998
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00054.jpg,cotton_leaf_variegation,cotton_leaf_variegation,1.0
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00055.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9997
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00056.jpg,cotton_leaf_variegation,cotton_leaf_variegation,1.0
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00057.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9931
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00058.jpg,cotton_leaf_variegation,cotton_leaf_variegation,1.0
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00059.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9997
+data/extra/cotton/x/Original Dataset/Leaf Variegation/LV00060.jpg,cotton_leaf_variegation,cotton_leaf_variegation,0.9998
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00121.jpg,cotton_leafhopper_damage,cotton_leaf_reddening,0.7305
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00122.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9008
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00123.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9866
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00124.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.3142
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00125.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.38
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00126.jpg,cotton_leafhopper_damage,cotton_curl_virus,0.5317
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00127.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9711
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00128.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9983
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00129.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9469
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00130.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9603
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00151.jpg,cotton_leafhopper_damage,cotton_leaf_reddening,0.5626
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00152.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9841
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00153.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.7286
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00154.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.4017
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00155.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9992
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00156.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9998
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00157.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9999
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00158.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9994
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00159.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9989
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00160.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9984
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00221.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.7923
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00222.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.7636
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00223.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9994
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00224.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9899
+data/extra/cotton/x/Original Dataset/Leaf Hopper Jassids/LHJ00225.jpg,cotton_leafhopper_damage,cotton_leafhopper_damage,0.9899
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124524 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124624 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124632 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124907 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124917 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124931 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_124933 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_125014 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_125016 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/20211008_125052 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153236 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153239 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153243 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153247 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9976
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153250 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153254 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153301 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153304 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9981
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153309 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9476
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153311 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9839
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161325 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161329 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161335 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161340 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161343 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161345 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161351 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161519 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161524 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9981
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161532 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162055 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162059 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162102 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162453 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162456 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9993
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162458 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162503 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162507 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162509 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162512 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9955
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162822 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162828 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162830 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162833 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162836 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9892
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164034 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164036 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164044 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9934
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164047 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9969
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164049 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164054 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164055 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9975
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164100 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164105 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164110 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164123 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164125 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164127 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164132 (Custom).jpg,mango_anthracnose,mango_anthracnose,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164136 (Custom).jpg,mango_anthracnose,mango_anthracnose,0.9985
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134633 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134641 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134644 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134647 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134653 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134656 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134659 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134702 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134704 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134707 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135148 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135151 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135157 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135204 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135207 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135211 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135215 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135218 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135221 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135232 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140029 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140031 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140056 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9908
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140134 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9435
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140205 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140224 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140229 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140231 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140234 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140237 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141308 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141312 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141316 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141320 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141324 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141335 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141521 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9963
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141524 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9991
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141548 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9982
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141609 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141614 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141626 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141631 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141642 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141645 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141649 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141652 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141656 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141659 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141702 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143157 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143159 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143213 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143215 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143216 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143218 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143223 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143226 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143228 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143231 (Custom).jpg,mango_bacterial_canker,mango_bacterial_canker,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161502 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161505 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161506 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161515 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161519 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161520 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9885
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161532 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161534 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9944
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161544 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161559 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161831 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161832 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161833 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161852 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161855 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161859 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161859(0) (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161904 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161908 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_161908(0) (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162101 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162103 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162110 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162115 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162120 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9972
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162121 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9993
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162125 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162125(0) (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162127 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Cutting Weevil/20211011_162130 (Custom) (Custom).jpg,mango_cutting_weevil,mango_cutting_weevil,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162047 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162050 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162054 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162058 (Custom).jpg,mango_die_back,mango_die_back,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162102 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162105 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162109 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162114 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162117 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162122 (Custom).jpg,mango_die_back,mango_die_back,0.9986
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162607 (Custom).jpg,mango_die_back,mango_die_back,0.9921
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162613 (Custom).jpg,mango_die_back,mango_die_back,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162617 (Custom).jpg,mango_die_back,mango_die_back,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162620 (Custom).jpg,mango_die_back,mango_die_back,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162625 (Custom).jpg,mango_die_back,mango_die_back,0.9992
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162629 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162635 (Custom).jpg,mango_die_back,mango_die_back,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162645 (Custom).jpg,mango_die_back,mango_die_back,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162648 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_162654 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163006 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163014 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163018 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163021 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163027 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163038 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163047 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163050 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163054 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163107 (Custom).jpg,mango_die_back,mango_die_back,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163803 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163806 (Custom).jpg,mango_die_back,mango_die_back,0.9977
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163809 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163815 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163819 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163822 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163827 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163830 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163834 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_163844 (Custom).jpg,mango_die_back,mango_die_back,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164054 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164057 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164100 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164102 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164111 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164113 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164117 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164123 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164131 (Custom).jpg,mango_die_back,mango_die_back,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/20211129_164135 (Custom).jpg,mango_die_back,mango_die_back,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_182142 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_182159 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_182209 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_182214 (Custom).jpg,mango_die_back,mango_die_back,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_182234 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_182411 (Custom).jpg,mango_die_back,mango_die_back,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_183316 (Custom).jpg,mango_die_back,mango_die_back,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_183425 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_183432 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_184024 (Custom).jpg,mango_die_back,mango_die_back,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_230010 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_230015 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211027_230019 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002047 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002052 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002057 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002101 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002119 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002122 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Die Back/IMG_20211028_002127 (Custom).jpg,mango_die_back,mango_die_back,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162227 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162229 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162236 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162239 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162242 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162245 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162352 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162354 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162357 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162400 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163041 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163043 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163047 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163051 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163054 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163058 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163104 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163106 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163111 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163122 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163123 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163126 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163128 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163130 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163132 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163134 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163136 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163138 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163140 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163141 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163638 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163640 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163653 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163656 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163706 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9987
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163707 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9542
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163713 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9889
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163717 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163720 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163723 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164120 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164122 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164126 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164128 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164133 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164135 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164139 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164142 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164145 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164148 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164445 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164447 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164449 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164502 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164504 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9983
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164512 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9782
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164514 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9466
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164517 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9534
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164520 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164535 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170222 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170224 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170230 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170233 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170235 (Custom).jpg,mango_gall_midge,mango_gall_midge,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170237 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170241 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170244 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170247 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170250 (Custom).jpg,mango_gall_midge,mango_gall_midge,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125015 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125024 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125032 (Custom).jpg,mango_healthy,mango_healthy,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125037 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125042 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125051 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125054 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125059 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125103 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_125108 (Custom).jpg,mango_healthy,mango_healthy,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155022 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155028 (Custom).jpg,mango_healthy,mango_healthy,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155034 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155045 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155053 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155058 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155119 (Custom).jpg,mango_healthy,mango_healthy,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155132 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155139 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155147 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155323 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155326 (Custom).jpg,mango_healthy,mango_healthy,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155330 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155339 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155342 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155345 (Custom).jpg,mango_healthy,mango_healthy,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155358 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155401 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155406 (Custom).jpg,mango_healthy,mango_healthy,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155418 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155719 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155725 (Custom).jpg,mango_healthy,mango_healthy,0.9983
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155734 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155737 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155743 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155750 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155753 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155758 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155812 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155815 (Custom).jpg,mango_healthy,mango_healthy,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155927 (Custom).jpg,mango_healthy,mango_healthy,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155931 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155936 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155942 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155945 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155948 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_155954 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160000 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160003 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160030 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160834 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160851 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160853 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160857 (Custom).jpg,mango_healthy,mango_healthy,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160903 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160908 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160913 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160920 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160921 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_160924 (Custom).jpg,mango_healthy,mango_healthy,0.9989
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161448 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161454 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161457 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161502 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161506 (Custom).jpg,mango_healthy,mango_healthy,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161510 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161515 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161519 (Custom).jpg,mango_healthy,mango_healthy,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161523 (Custom).jpg,mango_healthy,mango_healthy,0.9985
+data/extra/mango/x/MangoLeafBD Dataset/Healthy/20211231_161529 (Custom).jpg,mango_healthy,mango_healthy,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_121956 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_121958 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122000 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122001 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122002 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122004 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122006 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122012 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122015 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/20211109_122017 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123514 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9978
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123520 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123525 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123619 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9988
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123623 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123626 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9984
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123629 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9993
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123635 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9984
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123637 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9983
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123640 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9963
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124655 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124700 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124704 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124708 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124711 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124714 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124903 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9992
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124906 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124910 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124915 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9964
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124920 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124924 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124927 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9973
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124929 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124933 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124937 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124941 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9989
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124953 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9993
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124959 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125005 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125818 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125821 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125825 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125829 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125833 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9992
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125836 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125839 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125842 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125910 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125914 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130148 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130152 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130157 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130200 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130206 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130210 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130213 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130215 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.998
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130218 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130221 (Custom).jpg,mango_powdery_mildew,mango_powdery_mildew,0.999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121559 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9992
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121604 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121607 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9991
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121611 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9981
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121615 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9983
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121621 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121625 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9994
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121628 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121632 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121637 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122504 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122509 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122512 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122514 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122517 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122519 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122525 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9995
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122528 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122530 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122532 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122938 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122941 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122943 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9997
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122947 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122950 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122953 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122954 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122956 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122958 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123002 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123559 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123602 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123605 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123608 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123612 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9991
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123615 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9998
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123618 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9996
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123730 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123732 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123735 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154319 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154323 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154410 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154416 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154421 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154424 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9999
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154428 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154608 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,0.9987
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154758 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154801 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154919 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154923 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154927 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154931 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154934 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154937 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154939 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154942 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154958 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/mango/x/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_155003 (Custom).jpg,mango_sooty_mould,mango_sooty_mould,1.0
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310155672_615122330405118_141836114081908699_n (1).jpg,rice_bacterial_blight,rice_bacterial_blight,0.998
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310186129_1587918904994279_3358023107928269316_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9999
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310204379_844905173419386_2433971113517325536_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9966
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310206284_656083739226753_3914532778220688758_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.997
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310227896_2359522557534803_874180533767999718_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9945
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310242655_462324529121851_7634462214048329274_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9958
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310245436_530123098626208_7344551422469112740_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9954
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310246564_645862093898606_4326219695700720633_n.jpg,rice_bacterial_blight,rice_bacterial_blight,1.0
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310252428_829038964986259_6100403909234475320_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9985
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310271125_854878082364909_969723976098953938_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9581
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310287299_803094234309195_4665509542057031227_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9999
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310290439_684785263013773_6826715026678719745_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9999
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310298902_1613877562348531_1007280443627564728_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9977
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310301288_829532258098749_271686150820095018_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9982
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310321695_687983289408936_7725850286696211803_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9995
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310335563_689649512083368_5156866007167643059_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9996
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310346992_1108086863410406_8151012851109379531_n (1).jpg,rice_bacterial_blight,rice_tungro_virus,0.74
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310348568_1576915136115241_4061210897780894592_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9997
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310348569_496418645770619_1973838462801256641_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.976
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/310398982_1743511802696734_8223560625839530939_n (1).jpg,rice_bacterial_blight,rice_bacterial_blight,0.9998
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314675712_625650222639071_2589804356355308691_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9995
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314678583_438510178466480_3607749174548309620_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9971
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314697782_5612750502150745_5814902332967440189_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9999
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314702573_523287219813784_9055721019609953534_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9997
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314860880_1269561237234922_2030127976134928341_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9999
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314908866_1572489049861194_2745779637557302996_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9972
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314923345_1130901067547900_8004910236694075430_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9947
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314989868_534931571427059_7838929276660168273_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9636
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314990569_2958429804456984_2635856298122951277_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9977
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/314991235_1781177362259728_2375544211862643572_n.jpg,rice_bacterial_blight,rice_bacterial_blight,1.0
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315101941_371070788540716_8224649232538059011_n.jpg,rice_bacterial_blight,rice_bacterial_blight,1.0
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315101944_1297318541097689_5451123898314564856_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.6878
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315103055_793382671749644_9052517081369098851_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9978
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315103057_1111400676175700_5432031046975784486_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9999
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315103063_624143302825103_7132876366463172174_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9953
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315103065_5765950963474243_5937345883256512876_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9994
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315103069_682543376486399_2331184656930360648_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9941
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315104143_1206895939923217_5543788513976286344_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9883
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315106325_522197449759150_6261279372278398762_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9998
+data/extra/rice/x/Original Images/Bacterial Leaf Blight/315107087_1171245770130671_2229195706849003534_n.jpg,rice_bacterial_blight,rice_bacterial_blight,0.9876
+data/extra/rice/x/Original Images/Brown Spot/310138548_585933979969601_3292203972379903687_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310166255_8397939406945445_2537616112883189039_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310184338_712786060181148_6045441015911569486_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310227896_1156794111890459_7330375921245463272_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310230697_687200202593410_773732709845143863_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310232432_916004359371667_480001528006557110_n.jpg,rice_brown_spot,rice_brown_spot,0.9912
+data/extra/rice/x/Original Images/Brown Spot/310235593_1080264705967044_7076671397801331634_n.jpg,rice_brown_spot,rice_tungro_virus,0.9813
+data/extra/rice/x/Original Images/Brown Spot/310235967_705575307176920_6174025801346000024_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310240154_653748513071128_7809190233150817814_n.jpg,rice_brown_spot,rice_brown_spot,0.9469
+data/extra/rice/x/Original Images/Brown Spot/310240474_1067068477295579_1067343616679042913_n.jpg,rice_brown_spot,rice_brown_spot,0.9979
+data/extra/rice/x/Original Images/Brown Spot/310456200_860362441810426_2125457529938607800_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/310464731_2095864390596693_7529287577372319351_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/310466281_445412417740074_3454842528657237988_n.jpg,rice_brown_spot,rice_brown_spot,0.9994
+data/extra/rice/x/Original Images/Brown Spot/310479672_1548736808895214_1122183377644120885_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/310503754_3406179269667322_6868493276527715507_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310509792_5559735287442458_3971883232493130140_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310515645_429000562741465_2293056403644865098_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310531220_463358079230548_4330153429928501160_n.jpg,rice_brown_spot,rice_brown_spot,0.4495
+data/extra/rice/x/Original Images/Brown Spot/310538123_800092631250475_2661903395682189719_n.jpg,rice_brown_spot,rice_brown_spot,0.9874
+data/extra/rice/x/Original Images/Brown Spot/310549204_862490201570514_2698855657437861283_n.jpg,rice_brown_spot,rice_tungro_virus,0.4952
+data/extra/rice/x/Original Images/Brown Spot/310977568_1514622672347385_8736818964133698049_n.jpg,rice_brown_spot,rice_brown_spot,0.9611
+data/extra/rice/x/Original Images/Brown Spot/310984154_694067871853184_2163653223673718597_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310987026_495529472618032_469706044882835937_n (1).jpg,rice_brown_spot,rice_brown_spot,0.9885
+data/extra/rice/x/Original Images/Brown Spot/310996256_842961983582812_6278524794023676205_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/310997509_578806160671820_2590837107383300728_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/311021703_1507971309689477_3485279124224682658_n.jpg,rice_brown_spot,rice_brown_spot,0.9852
+data/extra/rice/x/Original Images/Brown Spot/311026301_667593804714222_1324197971946391729_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/311040835_1082378245793340_3748689263983894360_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/311043994_3234524246878187_6853227440626132597_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/311052757_578359977380937_3643681530688443368_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/312200158_2052677011592758_4127150590826511509_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/312207002_2741301756002006_8386953099903781042_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/312216426_427424412918302_4487343712450077075_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/312217600_2173196119533853_7591157869470821724_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/312250047_1501595143682656_6875401553277024264_n.jpg,rice_brown_spot,rice_bacterial_blight,0.4979
+data/extra/rice/x/Original Images/Brown Spot/312285453_1846453892358024_562901013174433459_n.jpg,rice_brown_spot,rice_brown_spot,0.9791
+data/extra/rice/x/Original Images/Brown Spot/312316744_578052897456678_8878432331654448719_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Brown Spot/312326382_3211361932446366_6682615499917169209_n.jpg,rice_brown_spot,rice_brown_spot,0.9999
+data/extra/rice/x/Original Images/Brown Spot/312411158_398111535753549_7820183711646867822_n.jpg,rice_brown_spot,rice_brown_spot,0.739
+data/extra/rice/x/Original Images/Brown Spot/312415299_824724295458341_4435560014065582603_n.jpg,rice_brown_spot,rice_brown_spot,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083701_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083711_01.jpg,rice_healthy,rice_healthy,0.9999
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083727_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083741_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083809_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083820_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083843_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083903_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083906_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027083921.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090331.jpg,rice_healthy,rice_healthy,0.9992
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090340_01.jpg,rice_healthy,rice_healthy,0.9988
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090354_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090355_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090402_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090411_01.jpg,rice_healthy,rice_healthy,0.9908
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090415_01.jpg,rice_healthy,rice_healthy,0.9985
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090419_01.jpg,rice_healthy,rice_healthy,0.6019
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090422.jpg,rice_healthy,rice_healthy,0.995
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027090436.jpg,rice_healthy,rice_healthy,0.9999
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091806_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091818_01.jpg,rice_healthy,rice_healthy,0.9999
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091846_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091902_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091933.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091940.jpg,rice_healthy,rice_healthy,0.9999
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091949_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027091956_01.jpg,rice_healthy,rice_healthy,0.9999
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027092031_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Healthy Leaf/IMG20231027092100_01.jpg,rice_healthy,rice_healthy,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091256.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091259.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091307.jpg,rice_tungro_virus,rice_tungro_virus,0.9992
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091340.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091345.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091347.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091354.jpg,rice_tungro_virus,rice_tungro_virus,0.9999
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091401.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091405.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_091411.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092358.jpg,rice_tungro_virus,rice_tungro_virus,0.9998
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092403.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092410.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092416.jpg,rice_tungro_virus,rice_tungro_virus,0.9999
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092420.jpg,rice_tungro_virus,rice_tungro_virus,0.9999
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092428.jpg,rice_tungro_virus,rice_tungro_virus,1.0
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092432.jpg,rice_tungro_virus,rice_tungro_virus,0.9999
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092436.jpg,rice_tungro_virus,rice_tungro_virus,0.9987
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092447.jpg,rice_tungro_virus,rice_tungro_virus,0.5538
+data/extra/rice/x/Original Images/Tungro Virus/20231027_092450.jpg,rice_tungro_virus,rice_tungro_virus,0.9069
+data/extra/rice/x/Original Images/Tungro Virus/310853987_808922100224499_1782628690862739867_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9985
+data/extra/rice/x/Original Images/Tungro Virus/310858682_1157260805227050_504034491669553958_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9957
+data/extra/rice/x/Original Images/Tungro Virus/310864115_680848040068733_297764260615056490_n.jpg,rice_tungro_virus,sugarcane_yellow_disease,0.9933
+data/extra/rice/x/Original Images/Tungro Virus/310887121_433725515418425_8329625995980831063_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9782
+data/extra/rice/x/Original Images/Tungro Virus/310905712_676731077353571_1226416667545354658_n (1).jpg,rice_tungro_virus,rice_tungro_virus,0.9939
+data/extra/rice/x/Original Images/Tungro Virus/310935045_668649344644230_7340995907597209416_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.5378
+data/extra/rice/x/Original Images/Tungro Virus/310949137_475181868050032_5643835808243661523_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9934
+data/extra/rice/x/Original Images/Tungro Virus/310965605_2097293530661359_342849557705737694_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9993
+data/extra/rice/x/Original Images/Tungro Virus/310977133_557053889758233_7902809781452832866_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9995
+data/extra/rice/x/Original Images/Tungro Virus/310992297_5757601620928763_6689482061341883117_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.6161
+data/extra/rice/x/Original Images/Tungro Virus/310997509_948650016018116_1256797957062704030_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.9262
+data/extra/rice/x/Original Images/Tungro Virus/311011284_618860806687490_6184160514985253202_n (1).jpg,rice_tungro_virus,rice_tungro_virus,0.9999
+data/extra/rice/x/Original Images/Tungro Virus/311025707_1127815761219760_6638192155412520177_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9661
+data/extra/rice/x/Original Images/Tungro Virus/311039238_698668801694257_5281982016457142340_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.995
+data/extra/rice/x/Original Images/Tungro Virus/311074308_514751183892118_2717955295308456702_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9551
+data/extra/rice/x/Original Images/Tungro Virus/311124010_952353622391471_5418530257230415945_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.996
+data/extra/rice/x/Original Images/Tungro Virus/311124014_487515326672920_2288132983398637297_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9577
+data/extra/rice/x/Original Images/Tungro Virus/311151036_5554131108036912_1277920390382865385_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9551
+data/extra/rice/x/Original Images/Tungro Virus/311156425_5670613863029210_5647177995040242266_n.jpg,rice_tungro_virus,rice_tungro_virus,0.6722
+data/extra/rice/x/Original Images/Tungro Virus/311228557_1256624291562373_5006144916115853738_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.9578
+data/extra/rice/x/Original Images/Tungro Virus/313199222_3243493292576710_7474365912712924818_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9989
+data/extra/rice/x/Original Images/Tungro Virus/313202978_1333936047416451_9197963406124724448_n.jpg,rice_tungro_virus,rice_tungro_virus,0.7467
+data/extra/rice/x/Original Images/Tungro Virus/313276290_810675610261440_6365694331633909071_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9981
+data/extra/rice/x/Original Images/Tungro Virus/313290051_850042486148444_822354297154567821_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9011
+data/extra/rice/x/Original Images/Tungro Virus/313291681_1117183462320763_4544527238876029244_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9991
+data/extra/rice/x/Original Images/Tungro Virus/313297072_2018173358376655_7387558375491251387_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9995
+data/extra/rice/x/Original Images/Tungro Virus/313351797_1221711848408711_2416508152275846788_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.8425
+data/extra/rice/x/Original Images/Tungro Virus/313398992_1315020555911491_3726555706906212414_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9637
+data/extra/rice/x/Original Images/Tungro Virus/313446882_450904437061335_297193400785572983_n.jpg,rice_tungro_virus,rice_tungro_virus,0.7828
+data/extra/rice/x/Original Images/Tungro Virus/313473800_662257422148252_5996496500964280352_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9957
+data/extra/rice/x/Original Images/Tungro Virus/315025168_885942549514958_410968716638224833_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.6376
+data/extra/rice/x/Original Images/Tungro Virus/315066326_834327244474901_2483939669096820473_n.jpg,rice_tungro_virus,rice_brown_spot,0.8283
+data/extra/rice/x/Original Images/Tungro Virus/315085202_1625996471194958_6659674365267875090_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9888
+data/extra/rice/x/Original Images/Tungro Virus/315091661_434064708914940_6396229293228550745_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.9935
+data/extra/rice/x/Original Images/Tungro Virus/315102597_1266038787574065_7208802774790833818_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9947
+data/extra/rice/x/Original Images/Tungro Virus/315109192_376288577988389_3200960401410133787_n (1).jpg,rice_tungro_virus,rice_bacterial_blight,0.5965
+data/extra/rice/x/Original Images/Tungro Virus/315109272_2915040742138888_1729940556233483712_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9488
+data/extra/rice/x/Original Images/Tungro Virus/315112388_703565500789296_7591840507813831220_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.9224
+data/extra/rice/x/Original Images/Tungro Virus/315146239_1249007172612735_8062719497942942747_n.jpg,rice_tungro_virus,rice_bacterial_blight,0.9977
+data/extra/rice/x/Original Images/Tungro Virus/315203775_1069188537093572_5855798005229584370_n.jpg,rice_tungro_virus,rice_tungro_virus,0.9943
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (322).jpeg,sugarcane_healthy,sugarcane_healthy,0.9847
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (323).jpeg,sugarcane_healthy,sugarcane_healthy,0.9959
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (324).jpeg,sugarcane_healthy,sugarcane_healthy,0.9926
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (325).jpeg,sugarcane_healthy,sugarcane_healthy,0.9976
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (326).jpeg,sugarcane_healthy,sugarcane_healthy,0.9788
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (327).jpeg,sugarcane_healthy,sugarcane_healthy,0.9954
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (328).jpeg,sugarcane_healthy,sugarcane_healthy,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (329).jpeg,sugarcane_healthy,sugarcane_healthy,0.9582
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (330).jpeg,sugarcane_healthy,sugarcane_mosaic,0.6471
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (331).jpeg,sugarcane_healthy,sugarcane_healthy,0.997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (342).jpeg,sugarcane_healthy,sugarcane_healthy,0.8426
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (343).jpeg,sugarcane_healthy,sugarcane_mosaic,0.8715
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (344).jpeg,sugarcane_healthy,sugarcane_healthy,0.9976
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (345).jpeg,sugarcane_healthy,sugarcane_healthy,0.718
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (346).jpeg,sugarcane_healthy,sugarcane_healthy,0.9984
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (347).jpeg,sugarcane_healthy,sugarcane_healthy,0.9698
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (348).jpeg,sugarcane_healthy,sugarcane_mosaic,0.8653
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (349).jpeg,sugarcane_healthy,sugarcane_mosaic,0.9681
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (350).jpeg,sugarcane_healthy,sugarcane_mosaic,0.9836
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (351).jpeg,sugarcane_healthy,sugarcane_healthy,0.9983
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (409).jpeg,sugarcane_healthy,sugarcane_healthy,0.9985
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (410).jpeg,sugarcane_healthy,sugarcane_healthy,0.9991
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (411).jpeg,sugarcane_healthy,sugarcane_healthy,0.6562
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (412).jpeg,sugarcane_healthy,sugarcane_healthy,0.5735
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (413).jpeg,sugarcane_healthy,sugarcane_healthy,0.9549
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (416).jpeg,sugarcane_healthy,sugarcane_healthy,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (417).jpeg,sugarcane_healthy,sugarcane_healthy,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (418).jpeg,sugarcane_healthy,sugarcane_healthy,0.9931
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (419).jpeg,sugarcane_healthy,sugarcane_healthy,0.9993
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (420).jpeg,sugarcane_healthy,sugarcane_healthy,0.999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (519).jpeg,sugarcane_healthy,sugarcane_mosaic,0.9072
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (520).jpeg,sugarcane_healthy,sugarcane_healthy,0.9989
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (521).jpeg,sugarcane_healthy,sugarcane_mosaic,0.9414
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (522).jpeg,sugarcane_healthy,sugarcane_mosaic,0.7917
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (62).jpeg,sugarcane_healthy,sugarcane_healthy,0.9935
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (63).jpeg,sugarcane_healthy,sugarcane_healthy,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (64).jpeg,sugarcane_healthy,sugarcane_healthy,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (65).jpeg,sugarcane_healthy,sugarcane_healthy,0.9809
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (66).jpeg,sugarcane_healthy,sugarcane_mosaic,0.7817
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (67).jpeg,sugarcane_healthy,sugarcane_mosaic,0.9752
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (68).jpeg,sugarcane_healthy,sugarcane_healthy,0.9507
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (69).jpeg,sugarcane_healthy,sugarcane_healthy,0.9985
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (70).jpeg,sugarcane_healthy,sugarcane_healthy,0.9938
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (71).jpeg,sugarcane_healthy,sugarcane_mosaic,0.7252
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (72).jpeg,sugarcane_healthy,sugarcane_healthy,0.9992
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (73).jpeg,sugarcane_healthy,sugarcane_healthy,0.9832
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (74).jpeg,sugarcane_healthy,sugarcane_healthy,0.9818
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (75).jpeg,sugarcane_healthy,sugarcane_healthy,0.9428
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (76).jpeg,sugarcane_healthy,sugarcane_healthy,0.8777
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (77).jpeg,sugarcane_healthy,sugarcane_healthy,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (78).jpeg,sugarcane_healthy,sugarcane_healthy,0.9414
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (79).jpeg,sugarcane_healthy,sugarcane_healthy,0.8091
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (80).jpeg,sugarcane_healthy,sugarcane_mosaic,0.8393
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Healthy/healthy (81).jpeg,sugarcane_healthy,sugarcane_healthy,0.9991
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (159).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9748
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (160).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (161).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (162).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (163).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9953
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (164).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.993
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (165).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (166).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9937
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (167).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (168).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (302).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9981
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (303).jpeg,sugarcane_mosaic,sugarcane_healthy,0.6479
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (304).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (305).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.989
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (306).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9978
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (307).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9978
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (308).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (309).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (31).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (310).jpeg,sugarcane_mosaic,sugarcane_yellow_disease,0.9403
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (311).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (312).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9988
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (313).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (314).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (315).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9992
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (316).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (317).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (318).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9975
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (319).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9851
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (32).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (320).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (321).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (33).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (34).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (35).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (36).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (37).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (38).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9993
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (39).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9984
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (40).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (403).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (404).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.8903
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (405).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (406).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (437).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9988
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (438).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.8043
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (439).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9735
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (440).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (441).jpeg,sugarcane_mosaic,sugarcane_mosaic,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Mosaic/mosaic (442).jpeg,sugarcane_mosaic,sugarcane_mosaic,0.9094
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (112).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (113).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (114).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (115).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9643
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (116).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (117).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9871
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (118).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (119).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (120).jpeg,sugarcane_red_rot,maize_leaf_blight,0.4974
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (121).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9762
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (142).jpeg,sugarcane_red_rot,sugarcane_rust,0.9991
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (143).jpeg,sugarcane_red_rot,rice_bacterial_blight,0.5626
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (144).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (145).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9898
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (146).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9888
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (147).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9982
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (148).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9959
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (149).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (150).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9911
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (151).jpeg,sugarcane_red_rot,rice_bacterial_blight,0.7715
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (192).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (193).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (195).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9942
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (197).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (198).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.5848
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (200).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9854
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (202).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9885
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (204).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (205).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (206).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (267).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9943
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (268).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (269).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.984
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (270).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (271).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (272).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (273).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9989
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (274).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (275).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9989
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (276).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9991
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (327).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9946
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (328).jpeg,sugarcane_red_rot,sugarcane_yellow_disease,0.9943
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (329).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9955
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (330).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9992
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (331).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9982
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (332).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (333).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (334).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (335).jpeg,sugarcane_red_rot,sugarcane_rust,0.9643
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (336).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9836
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (427).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (428).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (429).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (430).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (431).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.953
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (432).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9989
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (433).jpeg,sugarcane_red_rot,sugarcane_rust,0.9218
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (434).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (435).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.6366
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (436).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9528
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (51).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9912
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (52).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (53).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (54).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (55).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (56).jpeg,sugarcane_red_rot,sugarcane_red_rot,0.9947
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (57).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (58).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (59).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/RedRot/redrot (60).jpeg,sugarcane_red_rot,sugarcane_red_rot,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (153).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (154).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (155).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (156).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (157).jpeg,sugarcane_rust,sugarcane_rust,0.9976
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (158).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (159).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (160).jpeg,sugarcane_rust,sugarcane_rust,0.9979
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (161).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (162).jpeg,sugarcane_rust,sugarcane_rust,0.9946
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (204).jpeg,sugarcane_rust,sugarcane_rust,0.9984
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (205).jpeg,sugarcane_rust,sugarcane_rust,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (206).jpeg,sugarcane_rust,sugarcane_rust,0.9977
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (207).jpeg,sugarcane_rust,sugarcane_rust,0.9884
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (208).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (209).jpeg,sugarcane_rust,sugarcane_rust,0.999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (210).jpeg,sugarcane_rust,sugarcane_rust,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (211).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (212).jpeg,sugarcane_rust,sugarcane_rust,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (213).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (276).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (277).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (278).jpeg,sugarcane_rust,sugarcane_rust,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (279).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (280).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (281).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (282).jpeg,sugarcane_rust,sugarcane_rust,0.9755
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (283).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (284).jpeg,sugarcane_rust,sugarcane_rust,0.999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (285).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (387).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (388).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (389).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (395).jpeg,sugarcane_rust,sugarcane_rust,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (403).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (407).jpeg,sugarcane_rust,sugarcane_rust,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (410).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (414).jpeg,sugarcane_rust,sugarcane_rust,0.9664
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (415).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (416).jpeg,sugarcane_rust,sugarcane_rust,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (55).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (56).jpeg,sugarcane_rust,sugarcane_rust,0.8434
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (57).jpeg,sugarcane_rust,sugarcane_rust,0.9987
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (59).jpeg,sugarcane_rust,sugarcane_rust,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (62).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (63).jpeg,sugarcane_rust,sugarcane_rust,0.9989
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (68).jpeg,sugarcane_rust,sugarcane_rust,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (70).jpeg,sugarcane_rust,sugarcane_rust,0.9713
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (71).jpeg,sugarcane_rust,sugarcane_rust,0.999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Rust/rust (72).jpeg,sugarcane_rust,sugarcane_rust,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (153).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (154).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (155).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (156).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9991
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (157).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9638
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (158).jpeg,sugarcane_yellow_disease,sugarcane_healthy,0.8512
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (159).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (160).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (161).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (162).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (194).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (195).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (196).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (197).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (198).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9998
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (199).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9913
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (200).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9873
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (201).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.8064
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (202).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (203).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (23).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9928
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (24).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (25).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (26).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.5145
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (266).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9638
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (267).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (268).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9968
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (269).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (27).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9981
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (270).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9894
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (271).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (272).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (273).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (274).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.8143
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (275).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (28).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (29).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (30).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9987
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (31).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (32).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9658
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (356).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (357).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (358).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9963
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (359).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9961
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (360).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9926
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (361).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9971
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (362).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (363).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.975
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (364).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9997
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (365).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9995
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (437).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9996
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (438).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9951
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (439).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (440).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9999
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (441).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (442).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (443).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,1.0
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (444).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9789
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (445).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9932
+data/extra/sugarcane/x/Sugarcane Leaf Disease Dataset/Yellow/yellow (446).jpeg,sugarcane_yellow_disease,sugarcane_yellow_disease,0.9998

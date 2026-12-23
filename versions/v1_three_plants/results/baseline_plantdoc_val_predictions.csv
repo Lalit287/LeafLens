@@ -1,0 +1,235 @@
+path,label,predicted,confidence
+data/plantdoc/train/Tomato leaf/20130609_151253_zpsc7d93f62.jpg,tomato_healthy,tomato_early_blight,0.495
+data/plantdoc/train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,tomato_healthy,tomato_late_blight,0.5416
+data/plantdoc/train/Tomato leaf/Basil%2Binfected%2Bby%2BTomato%2BSpotted%2BWilt%2BVirus.jpg,tomato_healthy,tomato_late_blight,0.6083
+data/plantdoc/train/Tomato leaf/IMG_3192.JPG.jpg,tomato_healthy,tomato_late_blight,0.6407
+data/plantdoc/train/Tomato leaf/depositphotos_143371585-stock-photo-tomato-leaf-closeup-isolated-on.jpg,tomato_healthy,tomato_late_blight,0.9983
+data/plantdoc/train/Tomato leaf/happier-inside.jpg,tomato_healthy,tomato_late_blight,0.4773
+data/plantdoc/train/Tomato leaf/mortgage-lifter-yellow-leaves-2.jpg,tomato_healthy,maize_grey_leaf_spot,0.9338
+data/plantdoc/train/Tomato leaf/stock-photo-tomato-leaves-close-up-macro-shot-isolated-on-white-background-78796204.jpg,tomato_healthy,potato_healthy,0.3961
+data/plantdoc/train/Tomato leaf/stock-vector-set-of-vector-elements-for-your-design-red-ripe-tomatoes-with-water-drops-tomato-leaves-and-tomato-203297116.jpg,tomato_healthy,tomato_late_blight,0.8821
+data/plantdoc/train/Tomato leaf/tomato-leaf.jpg,tomato_healthy,tomato_late_blight,0.9998
+data/plantdoc/train/Tomato leaf/tomato-leaves-9025906.jpg,tomato_healthy,tomato_late_blight,0.8224
+data/plantdoc/train/Tomato Early blight leaf/2373320.jpg,tomato_early_blight,tomato_early_blight,0.5882
+data/plantdoc/train/Tomato Early blight leaf/8%20mistakes%204.jpg,tomato_early_blight,tomato_early_blight,0.9159
+data/plantdoc/train/Tomato Early blight leaf/Diseased-Tomato-Plant.jpg,tomato_early_blight,tomato_late_blight,0.9604
+data/plantdoc/train/Tomato Early blight leaf/Tomato%20early%20blight%20target%20like%20leaf%20spot.jpg,tomato_early_blight,tomato_early_blight,0.3872
+data/plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg,tomato_early_blight,tomato_early_blight,0.9764
+data/plantdoc/train/Tomato Early blight leaf/blog_early_blight_628.jpg,tomato_early_blight,tomato_early_blight,0.8983
+data/plantdoc/train/Tomato Early blight leaf/ealryblight.jpg,tomato_early_blight,tomato_early_blight,0.9874
+data/plantdoc/train/Tomato Early blight leaf/early-blight-of-tomato-tomato-1.jpg,tomato_early_blight,potato_early_blight,0.7567
+data/plantdoc/train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BY9J8R.jpg,tomato_early_blight,tomato_early_blight,0.7371
+data/plantdoc/train/Tomato Early blight leaf/tomato-blight-phytophthora-infestans-early-stages-on-tomato-plant-b5n952.jpg,tomato_early_blight,potato_early_blight,0.4495
+data/plantdoc/train/Tomato Early blight leaf/tomato-blight-soil-treatment-early-tomato-blight-in-a-microcosm-lower-leaves-curl-up-and-die-bulls-eye-lesions-tomato-fungus-soil-treatment.jpg,tomato_early_blight,tomato_early_blight,0.967
+data/plantdoc/train/Tomato Early blight leaf/tomato_early-blight_02_zoom.jpg,tomato_early_blight,tomato_septoria,0.5433
+data/plantdoc/train/Tomato Early blight leaf/tomato_q1hq-early-blight-5052_zoom.jpg,tomato_early_blight,tomato_early_blight,0.6971
+data/plantdoc/train/Tomato Early blight leaf/web1_copy_early-blight-6-_0.jpg,tomato_early_blight,tomato_early_blight,0.5131
+data/plantdoc/train/Tomato leaf late blight/7262-drought.jpg,tomato_late_blight,tomato_late_blight,1.0
+data/plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,tomato_late_blight,tomato_late_blight,0.9048
+data/plantdoc/train/Tomato leaf late blight/Fig.%2014_opta.jpg,tomato_late_blight,tomato_late_blight,0.7867
+data/plantdoc/train/Tomato leaf late blight/LB-2-225x300.jpg,tomato_late_blight,tomato_late_blight,0.992
+data/plantdoc/train/Tomato leaf late blight/Late-Blight-A.jpg,tomato_late_blight,tomato_early_blight,0.9566
+data/plantdoc/train/Tomato leaf late blight/LateBlt09_05.jpg,tomato_late_blight,tomato_early_blight,0.9952
+data/plantdoc/train/Tomato leaf late blight/ToamtoLateBlight3-Version-3-oohvze.jpg,tomato_late_blight,tomato_late_blight,0.6738
+data/plantdoc/train/Tomato leaf late blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg,tomato_late_blight,tomato_late_blight,0.9863
+data/plantdoc/train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg,tomato_late_blight,tomato_late_blight,0.8045
+data/plantdoc/train/Tomato leaf late blight/late-blight-tomato-leaf.jpg,tomato_late_blight,tomato_late_blight,0.9985
+data/plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf1x1200.jpg,tomato_late_blight,tomato_late_blight,0.6885
+data/plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight.jpg2__0.jpg,tomato_late_blight,potato_late_blight,0.8858
+data/plantdoc/train/Tomato leaf late blight/tomato-blight-phytophthora-infestans-close-up-of-infected-leaf-b5n95x.jpg,tomato_late_blight,tomato_early_blight,0.3598
+data/plantdoc/train/Tomato leaf late blight/tomato-late-blight-conn-2015-139rcs.jpg,tomato_late_blight,tomato_late_blight,0.9985
+data/plantdoc/train/Tomato leaf late blight/tomato-late-blight-leaf-61-3x32.jpg,tomato_late_blight,potato_late_blight,0.5787
+data/plantdoc/train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-on-tomato-leaves-a15ym0.jpg,tomato_late_blight,tomato_early_blight,0.9115
+data/plantdoc/train/Tomato leaf late blight/tomato_D33a-Late-blight-015-OMAFHRT_zoom.jpg,tomato_late_blight,tomato_late_blight,0.9955
+data/plantdoc/train/Tomato leaf late blight/tomato_late-blight_05_zoom.jpg,tomato_late_blight,tomato_late_blight,0.9882
+data/plantdoc/train/Tomato leaf bacterial spot/05-069f1.jpg,tomato_bacterial_spot,maize_grey_leaf_spot,0.3743
+data/plantdoc/train/Tomato leaf bacterial spot/266914753eb19d87b80567baed1a0f66.jpg,tomato_bacterial_spot,potato_early_blight,0.4345
+data/plantdoc/train/Tomato leaf bacterial spot/Bacterial-Leaf-Spot-2.jpg,tomato_bacterial_spot,tomato_late_blight,0.9552
+data/plantdoc/train/Tomato leaf bacterial spot/Bacterial_spots562.jpg,tomato_bacterial_spot,tomato_late_blight,0.6628
+data/plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,tomato_bacterial_spot,tomato_late_blight,0.974
+data/plantdoc/train/Tomato leaf bacterial spot/IN0335.jpg,tomato_bacterial_spot,tomato_early_blight,0.8082
+data/plantdoc/train/Tomato leaf bacterial spot/LyraEDISServlet.jpg,tomato_bacterial_spot,tomato_early_blight,0.8661
+data/plantdoc/train/Tomato leaf bacterial spot/TC3.jpg,tomato_bacterial_spot,potato_early_blight,0.4883
+data/plantdoc/train/Tomato leaf bacterial spot/Tomato2_original.JPG?1472597932.jpg,tomato_bacterial_spot,maize_grey_leaf_spot,0.559
+data/plantdoc/train/Tomato leaf bacterial spot/bac-canker.jpg,tomato_bacterial_spot,tomato_early_blight,0.8849
+data/plantdoc/train/Tomato leaf bacterial spot/bacterial-speck-tomato-2.jpg,tomato_bacterial_spot,maize_healthy,0.5645
+data/plantdoc/train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-6-638.jpg,tomato_bacterial_spot,tomato_late_blight,0.6641
+data/plantdoc/train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-7-638.jpg,tomato_bacterial_spot,tomato_late_blight,0.8436
+data/plantdoc/train/Tomato leaf bacterial spot/beg.jpg,tomato_bacterial_spot,tomato_early_blight,0.9866
+data/plantdoc/train/Tomato leaf bacterial spot/droppedImage_3.jpg,tomato_bacterial_spot,tomato_septoria,0.885
+data/plantdoc/train/Tomato leaf bacterial spot/image3_original.JPG?1472755422.jpg,tomato_bacterial_spot,tomato_late_blight,0.9984
+data/plantdoc/train/Tomato leaf bacterial spot/kg32-beefsteak-tomatoes-08_lg.jpg,tomato_bacterial_spot,tomato_early_blight,0.9411
+data/plantdoc/train/Tomato leaf bacterial spot/tomato1A.jpg,tomato_bacterial_spot,tomato_late_blight,1.0
+data/plantdoc/train/Tomato leaf bacterial spot/tomato_xanthomonas_foliage.jpg,tomato_bacterial_spot,potato_late_blight,0.2879
+data/plantdoc/train/Tomato Septoria leaf spot/140714+%2811%29.JPG.jpg,tomato_septoria,tomato_late_blight,0.6917
+data/plantdoc/train/Tomato Septoria leaf spot/5336411888680960-600x272.jpeg.jpg,tomato_septoria,tomato_septoria,0.9824
+data/plantdoc/train/Tomato Septoria leaf spot/5516100468998144-600x272.jpeg.jpg,tomato_septoria,tomato_early_blight,0.9768
+data/plantdoc/train/Tomato Septoria leaf spot/5516100468998144.jpeg.jpg,tomato_septoria,tomato_septoria,0.6999
+data/plantdoc/train/Tomato Septoria leaf spot/5775225744523264.jpeg.jpg,tomato_septoria,tomato_septoria,0.3179
+data/plantdoc/train/Tomato Septoria leaf spot/6336392950972416.jpeg.jpg,tomato_septoria,tomato_early_blight,0.4968
+data/plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,tomato_septoria,tomato_early_blight,0.522
+data/plantdoc/train/Tomato Septoria leaf spot/IMG_0312_original.jpg,tomato_septoria,tomato_septoria,0.6053
+data/plantdoc/train/Tomato Septoria leaf spot/IMG_3175.jpg,tomato_septoria,tomato_late_blight,0.7066
+data/plantdoc/train/Tomato Septoria leaf spot/PHOTO_1333642732277.jpg,tomato_septoria,tomato_early_blight,0.5371
+data/plantdoc/train/Tomato Septoria leaf spot/Septoria-461x346.jpg,tomato_septoria,tomato_early_blight,0.9946
+data/plantdoc/train/Tomato Septoria leaf spot/Tomato+Problems+Septoria+Leaf+Spot.jpg,tomato_septoria,maize_healthy,0.481
+data/plantdoc/train/Tomato Septoria leaf spot/Tomato+leaf+spot2.jpg,tomato_septoria,potato_late_blight,0.4198
+data/plantdoc/train/Tomato Septoria leaf spot/Tomato_Septoria_Leaf_Spot.jpg,tomato_septoria,tomato_early_blight,0.9988
+data/plantdoc/train/Tomato Septoria leaf spot/classic-septoria.jpg,tomato_septoria,tomato_septoria,0.266
+data/plantdoc/train/Tomato Septoria leaf spot/gray-leaf-spot.jpg,tomato_septoria,potato_early_blight,0.9434
+data/plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-on-tomato-1.jpg,tomato_septoria,tomato_late_blight,0.7737
+data/plantdoc/train/Tomato Septoria leaf spot/septoria-lycopersici-ascomycota-common-fungal-leaf-disease-of-tomato-picture-id128110611.jpg,tomato_septoria,tomato_early_blight,0.9939
+data/plantdoc/train/Tomato Septoria leaf spot/septoria_tom_leaves1x1200.jpg,tomato_septoria,tomato_late_blight,0.8078
+data/plantdoc/train/Tomato Septoria leaf spot/septoria_tom_seedlings2x1200.jpg,tomato_septoria,tomato_early_blight,0.9642
+data/plantdoc/train/Tomato Septoria leaf spot/slide21-n.jpg,tomato_septoria,tomato_early_blight,0.586
+data/plantdoc/train/Tomato Septoria leaf spot/tomato-leaf-spot-septoria-lycopersici-leaf-spotting-on-tomato-at9jap.jpg,tomato_septoria,potato_early_blight,0.849
+data/plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5.jpg,tomato_septoria,tomato_early_blight,0.8572
+data/plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-600.jpg,tomato_septoria,tomato_early_blight,0.9999
+data/plantdoc/train/Tomato Septoria leaf spot/web1_copy_tomato-septoria-leaf-spot4.jpg,tomato_septoria,tomato_late_blight,0.6646
+data/plantdoc/train/Tomato Septoria leaf spot/x3-most-common-types-tomato-blight.jpg.pagespeed.ic.5cLJi6TXEi.jpg,tomato_septoria,tomato_early_blight,0.9998
+data/plantdoc/train/Tomato Septoria leaf spot/xgray-leaf-spot.jpg.pagespeed.ic.ltF8KfKtQ1.jpg,tomato_septoria,potato_early_blight,0.9434
+data/plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,tomato_leaf_mold,tomato_late_blight,0.9508
+data/plantdoc/train/Tomato mold leaf/4118c92ffde66d327ee14e4023320bf7.jpg,tomato_leaf_mold,tomato_early_blight,0.9976
+data/plantdoc/train/Tomato mold leaf/DSCN2697.jpg,tomato_leaf_mold,tomato_septoria,0.6649
+data/plantdoc/train/Tomato mold leaf/Fig.%2015_opta.jpg,tomato_leaf_mold,tomato_early_blight,0.8008
+data/plantdoc/train/Tomato mold leaf/Leaf+mold+tomato+%25282%2529.JPG.jpg,tomato_leaf_mold,tomato_early_blight,0.9959
+data/plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,tomato_leaf_mold,tomato_late_blight,0.9969
+data/plantdoc/train/Tomato mold leaf/Tomato+leaf+mold.jpg,tomato_leaf_mold,tomato_late_blight,0.9612
+data/plantdoc/train/Tomato mold leaf/TomatoLeafMold1-50QUALITY-16lgkq6.jpg,tomato_leaf_mold,potato_late_blight,0.4331
+data/plantdoc/train/Tomato mold leaf/dscf2712.jpg,tomato_leaf_mold,tomato_late_blight,0.9996
+data/plantdoc/train/Tomato mold leaf/grey-mould-botrytis-cinerea-on-bottom-of-a-tomato-leaf-late-in-the-AFRDAN.jpg,tomato_leaf_mold,tomato_late_blight,0.9999
+data/plantdoc/train/Tomato mold leaf/latest?cb=20100723105221.jpg,tomato_leaf_mold,tomato_late_blight,0.9075
+data/plantdoc/train/Tomato mold leaf/leaf_mold1.jpg,tomato_leaf_mold,potato_early_blight,0.7654
+data/plantdoc/train/Tomato mold leaf/leaf_mold_tomato1x1200.jpg,tomato_leaf_mold,tomato_late_blight,0.3888
+data/plantdoc/train/Tomato mold leaf/leaf_mold_tomato3x1200.jpg,tomato_leaf_mold,tomato_late_blight,0.9953
+data/plantdoc/train/Tomato mold leaf/leaf_mold_tomato4x1200.jpg,tomato_leaf_mold,tomato_late_blight,0.9984
+data/plantdoc/train/Tomato mold leaf/tomato-leaf-mold-2.jpg,tomato_leaf_mold,tomato_late_blight,0.8143
+data/plantdoc/train/Tomato mold leaf/tomato_fulvia.jpg,tomato_leaf_mold,maize_healthy,0.4408
+data/plantdoc/train/Tomato leaf mosaic virus/5Tomato+Mosaic+Virus.jpg,tomato_mosaic_virus,tomato_leaf_mold,0.993
+data/plantdoc/train/Tomato leaf mosaic virus/TNRV2.jpg,tomato_mosaic_virus,maize_grey_leaf_spot,0.3624
+data/plantdoc/train/Tomato leaf mosaic virus/Tomato+mosaic+virus.jpg,tomato_mosaic_virus,maize_grey_leaf_spot,0.7005
+data/plantdoc/train/Tomato leaf mosaic virus/mosaic-virus-foliage.jpg,tomato_mosaic_virus,tomato_late_blight,0.5035
+data/plantdoc/train/Tomato leaf mosaic virus/thumb-500.jpg,tomato_mosaic_virus,tomato_early_blight,0.9477
+data/plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,tomato_mosaic_virus,tomato_late_blight,0.7044
+data/plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus.jpg,tomato_mosaic_virus,maize_healthy,0.596
+data/plantdoc/train/Tomato leaf mosaic virus/tomato_virus_01_zoom.jpg,tomato_mosaic_virus,tomato_early_blight,0.7283
+data/plantdoc/train/Tomato leaf mosaic virus/tomato_virus_06_zoom.jpg,tomato_mosaic_virus,tomato_yellow_curl,0.7464
+data/plantdoc/train/Tomato leaf yellow virus/1342017-162221-44540.jpg,tomato_yellow_curl,potato_healthy,0.3431
+data/plantdoc/train/Tomato leaf yellow virus/36ca1410e232eec4a8003fe411246820.jpg,tomato_yellow_curl,tomato_septoria,0.8738
+data/plantdoc/train/Tomato leaf yellow virus/IMG_2684.JPG.jpg,tomato_yellow_curl,tomato_late_blight,0.5785
+data/plantdoc/train/Tomato leaf yellow virus/IU-TYLCV_img_6.jpg,tomato_yellow_curl,tomato_early_blight,0.9939
+data/plantdoc/train/Tomato leaf yellow virus/TYLCV-tomate-DB-441-170.jpg,tomato_yellow_curl,tomato_early_blight,0.8512
+data/plantdoc/train/Tomato leaf yellow virus/leaves-curling-on-tomato-plant-characteristic-symptoms-tomato-plants-leaves-curling-down-on-tomato-plant.jpg,tomato_yellow_curl,maize_healthy,0.9007
+data/plantdoc/train/Tomato leaf yellow virus/leaves-on-tomato-plant-turning-yellow-what-does-it-mean-when-your-plant-leaves-turn-yellow-tomato-leaf-problems-a-guide-to-leaves-tomato-plant-turning-yellow.jpg,tomato_yellow_curl,tomato_late_blight,0.9903
+data/plantdoc/train/Tomato leaf yellow virus/psyllid-yellows.jpg,tomato_yellow_curl,tomato_septoria,0.6069
+data/plantdoc/train/Tomato leaf yellow virus/r_tomato.jpg,tomato_yellow_curl,tomato_septoria,0.853
+data/plantdoc/train/Tomato leaf yellow virus/role-of-whitefly-in-plant-virus-transmission-by-pmanikandan-25-638.jpg,tomato_yellow_curl,tomato_late_blight,0.4817
+data/plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-pdf-78kb.jpg,tomato_yellow_curl,tomato_septoria,0.6864
+data/plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tomato-1.jpg,tomato_yellow_curl,tomato_late_blight,0.5833
+data/plantdoc/train/Tomato leaf yellow virus/tylcv.jpg,tomato_yellow_curl,tomato_early_blight,0.4927
+data/plantdoc/train/Potato leaf early blight/1024_x_576_-_alternaria_early_infection_symptoms_spreading.jpg,potato_early_blight,tomato_septoria,0.7823
+data/plantdoc/train/Potato leaf early blight/1024px-Phytophthora_infestans_potato_%27Dor%C3%A9%27%2C_aardappelziekte_Dor%C3%A9.jpg,potato_early_blight,potato_late_blight,0.9157
+data/plantdoc/train/Potato leaf early blight/1573852-Early-Blight-e1515624612559.jpg,potato_early_blight,tomato_early_blight,0.9999
+data/plantdoc/train/Potato leaf early blight/2D1A9552.jpg,potato_early_blight,potato_late_blight,0.9978
+data/plantdoc/train/Potato leaf early blight/3785483636_d888419c98_o.jpg,potato_early_blight,tomato_late_blight,0.7239
+data/plantdoc/train/Potato leaf early blight/80109626.jpg,potato_early_blight,tomato_late_blight,0.9911
+data/plantdoc/train/Potato leaf early blight/Blight-leaf-.jpg,potato_early_blight,potato_early_blight,0.9938
+data/plantdoc/train/Potato leaf early blight/Early_blight_on_tomato_leaves_7871930010-Fairfax.jpg,potato_early_blight,tomato_late_blight,0.6095
+data/plantdoc/train/Potato leaf early blight/IMG_0020.jpg,potato_early_blight,tomato_late_blight,1.0
+data/plantdoc/train/Potato leaf early blight/Potato-Blight-on-Leaves.jpg,potato_early_blight,tomato_late_blight,0.5822
+data/plantdoc/train/Potato leaf early blight/Potato-blight-leaves-B.jpg,potato_early_blight,tomato_late_blight,0.614
+data/plantdoc/train/Potato leaf early blight/Potato_Early_Blight_%26_Late_Blight.jpg,potato_early_blight,tomato_late_blight,0.618
+data/plantdoc/train/Potato leaf early blight/blight-2x.jpg,potato_early_blight,tomato_late_blight,0.7979
+data/plantdoc/train/Potato leaf early blight/eb2.jpg,potato_early_blight,potato_late_blight,0.4241
+data/plantdoc/train/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-bmmrxd.jpg,potato_early_blight,maize_healthy,0.3506
+data/plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesions-on-a-potato-leaf-by650f.jpg,potato_early_blight,potato_early_blight,0.9
+data/plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-target-spot-lesion-on-a-potato-leaf-x63fwh.jpg,potato_early_blight,potato_late_blight,0.4288
+data/plantdoc/train/Potato leaf early blight/potato_early-blight_01_zoom.jpg,potato_early_blight,tomato_early_blight,0.9762
+data/plantdoc/train/Potato leaf early blight/potato_early-blight_04_zoom.jpg,potato_early_blight,tomato_early_blight,0.8013
+data/plantdoc/train/Potato leaf late blight/22-late%20blight-advanced%20symptoms%20potato.jpg,potato_late_blight,tomato_early_blight,0.4217
+data/plantdoc/train/Potato leaf late blight/3720946948_339251cc94_z.jpg,potato_late_blight,tomato_late_blight,0.7504
+data/plantdoc/train/Potato leaf late blight/IMG_5390.jpg,potato_late_blight,potato_late_blight,0.5669
+data/plantdoc/train/Potato leaf late blight/Late_blight_on_potato_leaf.jpg,potato_late_blight,tomato_late_blight,0.9997
+data/plantdoc/train/Potato leaf late blight/Potato-Late-Blight-3-06202014.jpeg.jpg,potato_late_blight,tomato_late_blight,0.9935
+data/plantdoc/train/Potato leaf late blight/Potato-late-blight-in-field-trial-1.jpg,potato_late_blight,potato_late_blight,0.7477
+data/plantdoc/train/Potato leaf late blight/b3a52d4eda0deedc34260c4dee847a5b.jpg,potato_late_blight,tomato_early_blight,0.9998
+data/plantdoc/train/Potato leaf late blight/early_blight.jpg,potato_late_blight,tomato_early_blight,0.9561
+data/plantdoc/train/Potato leaf late blight/late-blight-leaf-figure1.jpg,potato_late_blight,tomato_early_blight,0.7536
+data/plantdoc/train/Potato leaf late blight/late-blight-leaf.jpg,potato_late_blight,tomato_late_blight,0.4556
+data/plantdoc/train/Potato leaf late blight/late_blight_potato_leaf_500.jpg,potato_late_blight,tomato_early_blight,0.6152
+data/plantdoc/train/Potato leaf late blight/lb4_l.jpg,potato_late_blight,potato_late_blight,0.878
+data/plantdoc/train/Potato leaf late blight/phytophthora-infestans-potato-blight-first-foliar-symptoms-on-solanum-EJKRCK.jpg,potato_late_blight,potato_early_blight,0.8005
+data/plantdoc/train/Potato leaf late blight/potato-late-blight-phytophthora-infestans-necrotic-disease-lesions-B7DEW3.jpg,potato_late_blight,tomato_late_blight,0.989
+data/plantdoc/train/Potato leaf late blight/potato-late-blight-phytophthora-infestans-necrotic-disease-lesions-B7G2EC.jpg,potato_late_blight,potato_early_blight,0.948
+data/plantdoc/train/Potato leaf late blight/potato-late-blight-symptom-on-leaves-PGB5H9.jpg,potato_late_blight,tomato_early_blight,0.9843
+data/plantdoc/train/Potato leaf late blight/potato_late-blight_02_zoom.jpg,potato_late_blight,tomato_late_blight,0.9982
+data/plantdoc/train/Potato leaf late blight/potato_late-blight_07_zoom.jpg,potato_late_blight,potato_late_blight,0.8358
+data/plantdoc/train/Corn Gray leaf spot/1193.jpg,maize_grey_leaf_spot,maize_leaf_blight,0.982
+data/plantdoc/train/Corn Gray leaf spot/Close-up-of-GLS.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.9979
+data/plantdoc/train/Corn Gray leaf spot/IMG_0004.JPG?itok=tv_vWPMi.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.5594
+data/plantdoc/train/Corn Gray leaf spot/IMG_5251.jpg,maize_grey_leaf_spot,maize_leaf_blight,0.8449
+data/plantdoc/train/Corn Gray leaf spot/IMG_6802%2B%25282%2529.JPG.jpg,maize_grey_leaf_spot,maize_healthy,0.6732
+data/plantdoc/train/Corn Gray leaf spot/cp_A-325_gray_leaf_spot_article.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.776
+data/plantdoc/train/Corn Gray leaf spot/g1902-3b.jpg,maize_grey_leaf_spot,maize_healthy,0.6211
+data/plantdoc/train/Corn Gray leaf spot/glfspot.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.9979
+data/plantdoc/train/Corn Gray leaf spot/gray_leaf_spot.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.759
+data/plantdoc/train/Corn Gray leaf spot/gray_leaf_spot_developing.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.9201
+data/plantdoc/train/Corn Gray leaf spot/grayleafspot99a.jpg,maize_grey_leaf_spot,maize_grey_leaf_spot,0.7899
+data/plantdoc/train/Corn Gray leaf spot/rsz0715grayleafspot.jpg,maize_grey_leaf_spot,maize_rust,0.9283
+data/plantdoc/train/Corn leaf blight/2-3%20Gray%20leaf%20spot%20BRUCE.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.995
+data/plantdoc/train/Corn leaf blight/20160812__13ST_xanthomonas~1.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.793
+data/plantdoc/train/Corn leaf blight/24154194959_fd4b42edde_b.jpg,maize_leaf_blight,maize_leaf_blight,0.3107
+data/plantdoc/train/Corn leaf blight/CmyiAkUUIAAqSEa.jpg,maize_leaf_blight,maize_healthy,0.9976
+data/plantdoc/train/Corn leaf blight/Corn+Blight+1970+Fungus%3A+Southern+Corn+Leaf+Blight.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9559
+data/plantdoc/train/Corn leaf blight/Corn-Disease-NCLB-A-Nelson-6-18-2015-F1.jpg,maize_leaf_blight,maize_healthy,0.9837
+data/plantdoc/train/Corn leaf blight/Corn-gray-leaf-spot-8-21.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9872
+data/plantdoc/train/Corn leaf blight/DSCN0119.jpg,maize_leaf_blight,maize_healthy,0.9075
+data/plantdoc/train/Corn leaf blight/DSCN0128.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9953
+data/plantdoc/train/Corn leaf blight/Erv-sprayed-4.jpg,maize_leaf_blight,maize_healthy,0.9961
+data/plantdoc/train/Corn leaf blight/FJ_018_F16271-2.jpg,maize_leaf_blight,maize_leaf_blight,0.9814
+data/plantdoc/train/Corn leaf blight/Figure-2-.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9304
+data/plantdoc/train/Corn leaf blight/IMG_1153.JPG.jpg,maize_leaf_blight,maize_healthy,0.7786
+data/plantdoc/train/Corn leaf blight/IMG_1468-431x323.JPG.jpg,maize_leaf_blight,tomato_late_blight,0.5537
+data/plantdoc/train/Corn leaf blight/Kelley%20NCLB.jpg,maize_leaf_blight,maize_leaf_blight,0.7896
+data/plantdoc/train/Corn leaf blight/Northern-Corn-Leaf-Blight.ashx.jpg,maize_leaf_blight,maize_healthy,0.9117
+data/plantdoc/train/Corn leaf blight/Northern-corn-leaf-blight-NM-F2.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9366
+data/plantdoc/train/Corn leaf blight/Northern-corn-leaf-blight2_twitter.jpg,maize_leaf_blight,maize_healthy,0.4038
+data/plantdoc/train/Corn leaf blight/P1000367.jpg,maize_leaf_blight,maize_leaf_blight,0.8865
+data/plantdoc/train/Corn leaf blight/Stewarts-Leaf-Blight-Phase-24.jpg,maize_leaf_blight,maize_leaf_blight,0.8297
+data/plantdoc/train/Corn leaf blight/bacterial-leaf-streak-corn.jpg,maize_leaf_blight,maize_healthy,0.9996
+data/plantdoc/train/Corn leaf blight/corn-baterial-leaf-stripe-f1b.JPG.jpg,maize_leaf_blight,maize_healthy,0.9892
+data/plantdoc/train/Corn leaf blight/corn-disease-update-fig-2-diplodia-leaf-streak1.jpg,maize_leaf_blight,tomato_late_blight,0.5975
+data/plantdoc/train/Corn leaf blight/corn-northern-corn-leaf-blight.jpg,maize_leaf_blight,maize_healthy,0.9892
+data/plantdoc/train/Corn leaf blight/corn-several-Holcus%20spot%20lesions-f4.jpg,maize_leaf_blight,maize_rust,0.279
+data/plantdoc/train/Corn leaf blight/corn-stalk-rot-leaf-symptoms-F1.jpg.jpeg,maize_leaf_blight,maize_healthy,0.7119
+data/plantdoc/train/Corn leaf blight/corn_disease_clip_image001_0003.jpg,maize_leaf_blight,maize_leaf_blight,0.9999
+data/plantdoc/train/Corn leaf blight/disease.jpg,maize_leaf_blight,maize_healthy,0.7938
+data/plantdoc/train/Corn leaf blight/gray-leaf-spot-severe--.jpg,maize_leaf_blight,maize_leaf_blight,0.4597
+data/plantdoc/train/Corn leaf blight/helminthosporium-or-turcicum-leaf-stains-on-corn-leaf-disease-of-corn-plant-R5GR3C.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.7761
+data/plantdoc/train/Corn leaf blight/image_1500x1500%253E.jpeg?1473988931.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9968
+data/plantdoc/train/Corn leaf blight/nclb-2015-n-mcghee.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.9099
+data/plantdoc/train/Corn leaf blight/ncls-2016-a-shirley.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.6024
+data/plantdoc/train/Corn leaf blight/northern-corn-leaf-blight.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.7786
+data/plantdoc/train/Corn leaf blight/stock-photo-northern-corn-leaf-blight-nclb-is-a-foliar-disease-of-corn-maize-caused-by-exserohilum-turcicum-592778861.jpg,maize_leaf_blight,maize_grey_leaf_spot,0.3345
+data/plantdoc/train/Corn leaf blight/swcdg1-e1482969712678-300x188.jpg,maize_leaf_blight,tomato_early_blight,0.7227
+data/plantdoc/train/Corn rust leaf/36687400253_a227c2ca28_b.jpg,maize_rust,maize_grey_leaf_spot,0.968
+data/plantdoc/train/Corn rust leaf/37310253326_7f32b316d1_b.jpg,maize_rust,maize_grey_leaf_spot,0.7652
+data/plantdoc/train/Corn rust leaf/37356969601_4208f8bb7f_b.jpg,maize_rust,maize_grey_leaf_spot,0.9869
+data/plantdoc/train/Corn rust leaf/Corn-southern-rust-C-Schleicher-7-31-F1.jpg,maize_rust,maize_leaf_blight,0.7989
+data/plantdoc/train/Corn rust leaf/Corn-southern-rust-early-F1a-8-7-15.jpg,maize_rust,maize_grey_leaf_spot,0.5788
+data/plantdoc/train/Corn rust leaf/CornRustFS1.jpg,maize_rust,maize_grey_leaf_spot,0.9808
+data/plantdoc/train/Corn rust leaf/STANDALONE_Southern-corn-rust_01-WEB.jpg,maize_rust,tomato_early_blight,0.5098
+data/plantdoc/train/Corn rust leaf/common-rust-upper-leaf-side.jpg,maize_rust,maize_healthy,0.9871
+data/plantdoc/train/Corn rust leaf/commonrust2-1024x768.jpg,maize_rust,maize_leaf_blight,0.989
+data/plantdoc/train/Corn rust leaf/corn-rust-3.jpg,maize_rust,maize_leaf_blight,0.6981
+data/plantdoc/train/Corn rust leaf/corn-rust.jpg,maize_rust,maize_grey_leaf_spot,0.9756
+data/plantdoc/train/Corn rust leaf/corn-southern-rust-spores.jpg,maize_rust,maize_rust,0.4467
+data/plantdoc/train/Corn rust leaf/corn_rust1_l.jpg,maize_rust,maize_rust,0.7882
+data/plantdoc/train/Corn rust leaf/ga-2015-06-01-crust-02.jpg,maize_rust,maize_leaf_blight,0.7661
+data/plantdoc/train/Corn rust leaf/imag4090.jpg,maize_rust,maize_grey_leaf_spot,0.9181
+data/plantdoc/train/Corn rust leaf/southern-rust-als.jpg,maize_rust,maize_grey_leaf_spot,0.7452
+data/plantdoc/train/Corn rust leaf/southern-rust-lower-side.jpg,maize_rust,maize_leaf_blight,0.9412
+data/plantdoc/train/Corn rust leaf/swcdg4.jpg,maize_rust,maize_grey_leaf_spot,0.9234
+data/plantdoc/train/Corn rust leaf/sweetcorn_Rust-2_zoom.jpg,maize_rust,maize_leaf_blight,0.7534
+data/plantdoc/train/Corn rust leaf/sweetcorn_Rust-3_zoom.jpg,maize_rust,maize_leaf_blight,0.2896
+data/plantdoc/train/Corn rust leaf/web1_cusoutherncornrust.jpg,maize_rust,tomato_septoria,0.6261

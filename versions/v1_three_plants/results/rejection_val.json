@@ -1,0 +1,8 @@
+{
+  "non_leaf": {
+    "photos": 100,
+    "rejected": 100,
+    "share_rejected": 1.0,
+    "wrongly_answered": []
+  }
+}

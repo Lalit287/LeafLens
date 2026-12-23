@@ -1,0 +1,34 @@
+                          precision    recall  f1-score   support
+
+          banana_healthy       1.00      1.00      1.00        10
+          banana_cordana       0.95      0.95      0.95        20
+   banana_pestalotiopsis       1.00      0.97      0.98        30
+         banana_sigatoka       0.98      1.00      0.99        60
+          cotton_healthy       1.00      1.00      1.00        30
+ cotton_bacterial_blight       0.91      1.00      0.95        30
+       cotton_curl_virus       0.98      0.89      0.93        56
+ cotton_herbicide_damage       0.98      1.00      0.99        40
+cotton_leafhopper_damage       0.92      0.88      0.90        25
+   cotton_leaf_reddening       0.97      0.90      0.93        70
+ cotton_leaf_variegation       0.62      1.00      0.77        10
+           mango_healthy       1.00      1.00      1.00        70
+       mango_anthracnose       1.00      1.00      1.00        60
+  mango_bacterial_canker       1.00      1.00      1.00        60
+    mango_cutting_weevil       1.00      1.00      1.00        30
+          mango_die_back       1.00      1.00      1.00        70
+        mango_gall_midge       1.00      1.00      1.00        70
+    mango_powdery_mildew       1.00      1.00      1.00        60
+       mango_sooty_mould       1.00      1.00      1.00        60
+            rice_healthy       1.00      1.00      1.00        30
+   rice_bacterial_blight       0.72      0.97      0.83        40
+         rice_brown_spot       0.97      0.93      0.95        40
+       rice_tungro_virus       0.94      0.77      0.84        60
+       sugarcane_healthy       0.95      0.78      0.86        54
+        sugarcane_mosaic       0.80      0.96      0.87        50
+       sugarcane_red_rot       1.00      0.90      0.95        70
+          sugarcane_rust       0.94      1.00      0.97        50
+sugarcane_yellow_disease       0.95      0.98      0.97        60
+
+               micro avg       0.96      0.96      0.96      1315
+               macro avg       0.95      0.96      0.95      1315
+            weighted avg       0.96      0.96      0.96      1315

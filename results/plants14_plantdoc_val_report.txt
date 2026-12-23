@@ -1,0 +1,33 @@
+                       precision    recall  f1-score   support
+
+       tomato_healthy       0.40      0.18      0.25        11
+  tomato_early_blight       0.29      0.29      0.29        14
+   tomato_late_blight       0.50      0.50      0.50        18
+tomato_bacterial_spot       0.55      0.55      0.55        20
+      tomato_septoria       0.57      0.46      0.51        26
+     tomato_leaf_mold       0.64      0.53      0.58        17
+  tomato_mosaic_virus       0.33      0.33      0.33         9
+   tomato_yellow_curl       0.89      0.62      0.73        13
+  potato_early_blight       0.50      0.42      0.46        19
+   potato_late_blight       0.39      0.71      0.50        17
+ maize_grey_leaf_spot       0.80      0.33      0.47        12
+    maize_leaf_blight       0.74      0.97      0.84        35
+           maize_rust       0.80      0.73      0.76        22
+        apple_healthy       0.68      0.76      0.72        17
+           apple_scab       0.73      0.69      0.71        16
+     apple_cedar_rust       0.80      0.75      0.77        16
+        grape_healthy       1.00      0.83      0.91        12
+      grape_black_rot       1.00      0.82      0.90        11
+       pepper_healthy       0.40      0.36      0.38        11
+pepper_bacterial_spot       0.64      0.69      0.67        13
+       cherry_healthy       0.55      0.67      0.60         9
+        peach_healthy       1.00      0.90      0.95        21
+   strawberry_healthy       0.83      0.88      0.86        17
+    blueberry_healthy       0.74      0.81      0.77        21
+    raspberry_healthy       0.79      1.00      0.88        23
+      soybean_healthy       0.70      0.64      0.67        11
+squash_powdery_mildew       0.92      0.96      0.94        24
+
+             accuracy                           0.68       455
+            macro avg       0.67      0.64      0.65       455
+         weighted avg       0.69      0.68      0.68       455

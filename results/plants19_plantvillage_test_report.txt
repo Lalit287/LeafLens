@@ -1,0 +1,44 @@
+                        precision    recall  f1-score   support
+
+        tomato_healthy       1.00      0.99      1.00       158
+   tomato_early_blight       0.86      0.93      0.89       100
+    tomato_late_blight       0.99      0.97      0.98       190
+ tomato_bacterial_spot       0.89      0.98      0.93       212
+       tomato_septoria       0.97      0.95      0.96       176
+      tomato_leaf_mold       0.97      0.99      0.98        92
+   tomato_mosaic_virus       1.00      0.95      0.97        40
+    tomato_yellow_curl       1.00      0.96      0.98       536
+   potato_early_blight       0.94      1.00      0.97       100
+    potato_late_blight       0.98      0.97      0.97       100
+        potato_healthy       1.00      1.00      1.00        12
+  maize_grey_leaf_spot       0.96      0.83      0.89        53
+     maize_leaf_blight       0.91      0.98      0.94        96
+            maize_rust       0.99      0.99      0.99       118
+         maize_healthy       0.99      0.98      0.99       115
+    tomato_target_spot       0.96      0.87      0.91       150
+   tomato_spider_mites       0.97      0.98      0.98       168
+         apple_healthy       0.99      1.00      1.00       162
+            apple_scab       1.00      0.92      0.96        60
+       apple_black_rot       0.98      1.00      0.99        60
+      apple_cedar_rust       0.93      1.00      0.97        28
+         grape_healthy       1.00      1.00      1.00        50
+       grape_black_rot       1.00      1.00      1.00       116
+   grape_black_measles       1.00      1.00      1.00       140
+     grape_leaf_blight       1.00      0.98      0.99       108
+        pepper_healthy       1.00      0.99      0.99       147
+ pepper_bacterial_spot       0.98      1.00      0.99       101
+        cherry_healthy       1.00      1.00      1.00        87
+ cherry_powdery_mildew       0.99      1.00      1.00       108
+         peach_healthy       0.97      0.97      0.97        36
+  peach_bacterial_spot       0.98      1.00      0.99       230
+    strawberry_healthy       1.00      1.00      1.00        44
+strawberry_leaf_scorch       1.00      1.00      1.00       109
+     blueberry_healthy       1.00      1.00      1.00       152
+     raspberry_healthy       1.00      1.00      1.00        38
+       soybean_healthy       0.99      1.00      0.99       508
+ squash_powdery_mildew       1.00      1.00      1.00       179
+orange_citrus_greening       1.00      1.00      1.00       552
+
+             micro avg       0.98      0.98      0.98      5431
+             macro avg       0.98      0.98      0.98      5431
+          weighted avg       0.98      0.98      0.98      5431

@@ -1,0 +1,86 @@
+{
+  "non_leaf": {
+    "photos": 100,
+    "rejected": 99,
+    "share_rejected": 0.99,
+    "wrongly_answered": [
+      [
+        "maize_grey_leaf_spot",
+        0.82,
+        "data/nonleaf_raw/imagenette2-160/val/n03417042/n03417042_9311.JPEG"
+      ]
+    ]
+  },
+  "other_crop_leaves": {
+    "photos": 125,
+    "rejected": 112,
+    "share_rejected": 0.896,
+    "wrongly_answered": [
+      [
+        "tomato_septoria",
+        0.83,
+        "data/plantdoc/test/Bell_pepper leaf spot/Bacterial-spot-pepper2.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.93,
+        "data/plantdoc/test/Blueberry leaf/leaf-blueberry-15281271.jpg"
+      ],
+      [
+        "maize_healthy",
+        0.77,
+        "data/plantdoc/test/Cherry leaf/d7b79dbc0bca0eb3e63fbe5dfb256ccd53d90a4eb1413_1260x1260.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.82,
+        "data/plantdoc/test/Raspberry leaf/leaves-of-raspberry-stock-picture-2529053.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.88,
+        "data/plantdoc/test/Soyabean leaf/leaf-raspberry-isolated-on-a-white-stock-photography-image-10106222-1625198.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.88,
+        "data/plantdoc/test/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-94266130.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.95,
+        "data/plantdoc/test/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-94700095.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.87,
+        "data/plantdoc/test/Soyabean leaf/stock-photo-soy-leaf-isolated-on-white-background-120961801.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.81,
+        "data/plantdoc/test/Strawberry leaf/strawberry-leaf-22360816.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.76,
+        "data/plantdoc/test/Strawberry leaf/strawberry-leaves-collection-white-background-36684676.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.92,
+        "data/plantdoc/test/grape leaf/depositphotos_3443387-stock-photo-the-green-grape-leaf-on.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.92,
+        "data/plantdoc/test/grape leaf/grape-leaf-14309623.jpg"
+      ],
+      [
+        "tomato_healthy",
+        0.87,
+        "data/plantdoc/test/grape leaf/grapevine-leaf-7466071.jpg"
+      ]
+    ]
+  }
+}

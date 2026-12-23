@@ -1,0 +1,25 @@
+{
+  "model": "plants19",
+  "temperature": 1.9553658962249756,
+  "threshold": 0.6434161067008972,
+  "target_accuracy": 0.85,
+  "target_reached_on_validation": true,
+  "val": {
+    "photos": 455,
+    "accuracy_all": 0.6879120879120879,
+    "accepted": 274,
+    "share_rejected": 0.39780219780219783,
+    "accuracy_accepted": 0.8503649635036497,
+    "calibration_error_before": 0.16972943298764284,
+    "calibration_error_after": 0.059588555320278624
+  },
+  "test": {
+    "photos": 236,
+    "accuracy_all": 0.6271186440677966,
+    "accepted": 134,
+    "share_rejected": 0.43220338983050843,
+    "accuracy_accepted": 0.7910447761194029,
+    "calibration_error_before": 0.2170839978981826,
+    "calibration_error_after": 0.07741552616580058
+  }
+}

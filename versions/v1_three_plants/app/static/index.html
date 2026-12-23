@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaf disease detector</title>
+<style>
+  :root { --bg:#f4f5ee; --card:#fff; --ink:#1d2a1f; --soft:#57645a; --line:#d5dacd; --go:#24613a; --go-ink:#fff; --warn:#8a5200; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141a15; --card:#1d251f; --ink:#e9efe6; --soft:#a5b2a6; --line:#364238; --go:#86cf9a; --go-ink:#10210f; --warn:#f0b45c; }
+  }
+  * { box-sizing:border-box }
+  [hidden] { display:none !important }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 system-ui,sans-serif }
+  main { max-width:30rem; margin:0 auto; padding:1.5rem 1rem 3rem }
+  h1 { font-size:1.6rem; line-height:1.2; margin:0 0 .4rem }
+  h2 { font-size:1.4rem; line-height:1.25; margin:0 }
+  p { margin:.4rem 0 } .soft { color:var(--soft) }
+  .buttons { display:grid; gap:.6rem; margin:1.25rem 0 }
+  .btn { display:block; text-align:center; padding:.9rem; border-radius:.6rem; border:1.5px solid var(--go); color:var(--go); font-weight:600; cursor:pointer }
+  .btn.main { background:var(--go); color:var(--go-ink) }
+  input[type=file] { position:absolute; opacity:0; width:1px; height:1px }
+  input:focus-visible + .btn { outline:3px solid var(--ink); outline-offset:3px }
+  input:disabled + .btn { opacity:.5; cursor:default }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:.8rem; overflow:hidden; margin-bottom:1rem }
+  .card img { display:block; width:100%; max-height:26rem; object-fit:contain }
+  .body { padding:1rem }
+  .unsure h2, .error h2 { color:var(--warn) }
+  figure { margin:1rem 0 0 } figure img { border-radius:.5rem }
+  figcaption, small { color:var(--soft); font-size:.9rem }
+  ul { padding-left:1.2rem; margin:.4rem 0 }
+</style>
+</head>
+<body>
+<main>
+  <h1>Leaf disease detector</h1>
+  <p class="soft">For tomato, potato and maize. Fill the frame with one leaf, in good light.</p>
+  <div class="buttons">
+    <div><input type="file" id="camera" accept="image/*" capture="environment"><label class="btn main" for="camera">Take a photo</label></div>
+    <div><input type="file" id="gallery" accept="image/*"><label class="btn" for="gallery">Choose a photo</label></div>
+  </div>
+  <section class="card" id="card" hidden>
+    <img id="photo" alt="Your photo">
+    <div class="body" id="out" role="status"></div>
+  </section>
+  <small>A student learning project, not an agronomic diagnosis. In our field test, about 1 in 5 answers were wrong. Ask an agriculture expert before treating a crop. Photos are analysed and not stored.</small>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const inputs = [$('camera'), $('gallery')];
+const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
+const pct = v => v > 0.99 ? 'over 99%' : Math.round(v * 100) + '%';
+let url;
+
+function show(kind, ...nodes) { $('out').className = 'body ' + kind; $('out').replaceChildren(...nodes); }
+
+function showDiagnosis(r) {
+  const healthy = r.condition === 'healthy';
+  const fig = el('figure'), img = el('img');
+  img.src = r.heatmap; img.alt = 'Heatmap over the photo';
+  fig.append(img, el('figcaption', 'Brighter areas influenced the result most. If they are not on the leaf, do not trust it.'));
+  const list = el('ul');
+  const others = r.others.filter(o => o.confidence >= 0.01);
+  others.forEach(o => list.append(el('li', `${o.crop}, ${o.condition}: ${pct(o.confidence)}`)));
+  show('', el('h2', healthy ? `${r.crop}: looks healthy` : `${r.crop}: ${r.condition}`),
+    el('p', `Confidence ${pct(r.confidence)}`), fig, ...(others.length ? [el('p', 'Also considered'), list] : []));
+}
+
+async function send(file) {
+  if (url) URL.revokeObjectURL(url);
+  $('photo').src = url = URL.createObjectURL(file);
+  $('card').hidden = false;
+  show('', el('p', 'Checking the leaf…'));
+  inputs.forEach(i => i.disabled = true);
+  try {
+    const form = new FormData(); form.append('file', file);
+    const res = await fetch('predict', { method: 'POST', body: form });
+    const r = await res.json().catch(() => ({}));
+    if (!res.ok) show('error', el('h2', 'Could not check this photo'), el('p', typeof r.detail === 'string' ? r.detail : 'Something went wrong. Try again.'));
+    else if (r.sure) showDiagnosis(r);
+    else show('unsure', el('h2', 'Not sure'), el('p', 'The detector cannot give a reliable answer for this photo. A closer photo of one tomato, potato or maize leaf, in focus and in even light, may help. If not, ask an agriculture expert.'));
+  } catch { show('error', el('h2', 'No connection'), el('p', 'Check your internet connection and try again.')); }
+  inputs.forEach(i => { i.disabled = false; i.value = ''; });
+}
+inputs.forEach(i => i.addEventListener('change', () => i.files[0] && send(i.files[0])));
+</script>
+</body>
+</html>

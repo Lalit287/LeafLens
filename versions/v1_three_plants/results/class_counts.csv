@@ -1,0 +1,16 @@
+label,plantdoc_test,plantdoc_train,plantdoc_val,plantvillage_test,plantvillage_train,plantvillage_val
+tomato_healthy,8,44,11,158,1268,159
+tomato_early_blight,9,56,14,100,800,100
+tomato_late_blight,10,75,18,190,1520,191
+tomato_bacterial_spot,9,79,19,216,1696,215
+tomato_septoria,11,106,27,178,1417,176
+tomato_leaf_mold,6,67,17,96,760,96
+tomato_mosaic_virus,10,34,9,40,312,21
+tomato_yellow_curl,6,54,13,536,4285,536
+potato_early_blight,8,76,19,100,800,100
+potato_late_blight,8,71,18,100,800,100
+potato_healthy,0,0,0,16,124,12
+maize_grey_leaf_spot,4,49,12,51,409,53
+maize_leaf_blight,12,141,36,96,793,96
+maize_rust,10,85,21,118,947,127
+maize_healthy,0,0,0,116,934,112

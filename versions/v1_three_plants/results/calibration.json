@@ -1,0 +1,25 @@
+{
+  "model": "mixed",
+  "temperature": 2.7981252670288086,
+  "threshold": 0.75639808177948,
+  "target_accuracy": 0.85,
+  "target_reached_on_validation": true,
+  "val": {
+    "photos": 234,
+    "accuracy_all": 0.5726495726495726,
+    "accepted": 72,
+    "share_rejected": 0.6923076923076923,
+    "accuracy_accepted": 0.8611111111111112,
+    "calibration_error_before": 0.27738169103096694,
+    "calibration_error_after": 0.07651446581396282
+  },
+  "test": {
+    "photos": 111,
+    "accuracy_all": 0.5135135135135135,
+    "accepted": 29,
+    "share_rejected": 0.7387387387387387,
+    "accuracy_accepted": 0.7931034482758621,
+    "calibration_error_before": 0.33460529913773407,
+    "calibration_error_after": 0.07529524478826435
+  }
+}

@@ -1,0 +1,12 @@
+.venv/
+.claude/
+data/*
+!data/splits.csv
+!data/backgrounds.csv
+checkpoints/
+results/*.log
+versions/*/results/*.log
+versions/v2_nineteen_plants/
+__pycache__/
+.pytest_cache/
+.DS_Store
